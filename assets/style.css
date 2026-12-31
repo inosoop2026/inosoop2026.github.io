@@ -1373,7 +1373,7 @@ body.home .cat-band--local { overflow: hidden; }
 body.home .cat-band--local .cat-inner { position: relative; z-index: 2; }
 body.home .cat-band-logo {
   position: absolute;
-  right: clamp(32px, 9vw, 130px);
+  right: clamp(8px, 4vw, 64px);
   top: 50%;
   transform: translateY(-50%);
   width: clamp(180px, 21vw, 270px);
@@ -1387,7 +1387,7 @@ body.home .cat-band-logo {
 @media (max-width: 820px) {
   body.home .cat-band-logo {
     position: absolute;
-    right: -24px;
+    right: -12px;
     bottom: 18px;
     top: auto;
     transform: none;
