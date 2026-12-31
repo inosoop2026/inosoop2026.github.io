@@ -555,7 +555,8 @@ body.home .showcase .container { position: relative; z-index: 2; }
 
 /* Banner 1 — LIVE: Abyss Pixel Dungeon over the real key art */
 body.home .showcase--abyss {
-  background: #040806 url("game-cover-wide.webp") center / cover no-repeat;
+  border-top: 0;
+  background: #050a08 url("game-cover-wide.webp") center 18% / cover no-repeat;
 }
 body.home .showcase--abyss::before {
   content: "";
@@ -563,8 +564,8 @@ body.home .showcase--abyss::before {
   inset: 0;
   z-index: 1;
   background:
-    linear-gradient(180deg, rgba(4, 8, 6, .18) 0%, rgba(4, 8, 6, .46) 40%, rgba(4, 8, 6, .95) 100%),
-    linear-gradient(90deg, rgba(4, 8, 6, .90) 0%, rgba(4, 8, 6, .66) 34%, rgba(4, 8, 6, .08) 72%);
+    linear-gradient(180deg, #050a08 0%, rgba(5, 10, 8, .78) 14%, rgba(4, 8, 6, .38) 38%, rgba(4, 8, 6, .95) 100%),
+    linear-gradient(90deg, rgba(4, 8, 6, .90) 0%, rgba(4, 8, 6, .62) 34%, rgba(4, 8, 6, .08) 72%);
   pointer-events: none;
 }
 body.home .showcase--abyss .showcase-inner {
