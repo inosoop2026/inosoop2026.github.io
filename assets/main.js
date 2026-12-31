@@ -70,6 +70,8 @@
     });
 
     syncDynamicLabels();
+    setTrailerLang(lang);
+    syncTrailerUI();
   }
 
   /* ---------- Theme ---------- */
@@ -123,6 +125,105 @@
     });
   }
 
+  /* ---------- Trailer video (Abyss Pixel Dungeon, KR / EN) ---------- */
+  var trailer = null;
+
+  function syncTrailerUI() {
+    if (!trailer) return;
+    var dict = I18N[lang] || {};
+    var paused = trailer.video.paused;
+    trailer.toggle.setAttribute('data-paused', paused ? 'true' : 'false');
+    trailer.toggle.setAttribute('aria-label', dict[paused ? 'trailer.play' : 'trailer.pause'] || '');
+    if (trailer.full) {
+      var fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+      var isFs = fsEl === trailer.frame;
+      trailer.full.setAttribute('data-fs', isFs ? 'true' : 'false');
+      trailer.full.setAttribute('aria-label', dict[isFs ? 'trailer.exit_fullscreen' : 'trailer.fullscreen'] || '');
+    }
+  }
+
+  function tryPlayTrailer() {
+    if (!trailer || trailer.userPaused || !trailer.inView) return;
+    var p = trailer.video.play();
+    if (p && p.catch) p.catch(function () { /* autoplay may be blocked */ });
+  }
+
+  function setTrailerLang(next) {
+    if (!trailer) return;
+    var video = trailer.video;
+    if (video.dataset.lang === next) return;
+    var src = video.getAttribute(next === 'en' ? 'data-src-en' : 'data-src-ko');
+    if (!src) return;
+    video.dataset.lang = next;
+    video.src = src;
+    try { video.load(); } catch (e) { /* ignore */ }
+    tryPlayTrailer();
+  }
+
+  function initTrailer() {
+    var frame = document.getElementById('abyss-trailer');
+    var video = document.getElementById('trailer-video');
+    var toggle = document.getElementById('trailer-toggle');
+    var full = document.getElementById('trailer-full');
+    if (!frame || !video || !toggle) return;
+    trailer = { frame: frame, video: video, toggle: toggle, full: full, userPaused: false, inView: true };
+
+    var reduce = false;
+    try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { /* ignore */ }
+    if (reduce) {
+      trailer.userPaused = true;
+      try { video.pause(); } catch (e) { /* ignore */ }
+    }
+
+    toggle.addEventListener('click', function () {
+      if (video.paused) {
+        trailer.userPaused = false;
+        tryPlayTrailer();
+      } else {
+        trailer.userPaused = true;
+        video.pause();
+      }
+    });
+
+    video.addEventListener('play', syncTrailerUI);
+    video.addEventListener('pause', syncTrailerUI);
+    video.addEventListener('loadeddata', syncTrailerUI);
+
+    if (full) {
+      full.addEventListener('click', function () {
+        var fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+        if (fsEl === frame) {
+          var exit = document.exitFullscreen || document.webkitExitFullscreen;
+          if (exit) { try { exit.call(document); } catch (e) { /* ignore */ } }
+          return;
+        }
+        var req = frame.requestFullscreen || frame.webkitRequestFullscreen;
+        if (req) {
+          try {
+            var r = req.call(frame);
+            if (r && r.catch) r.catch(function () { /* ignore */ });
+          } catch (e) { /* ignore */ }
+        } else if (video.webkitEnterFullscreen) {
+          try { video.webkitEnterFullscreen(); } catch (e) { /* ignore */ }
+        }
+      });
+      document.addEventListener('fullscreenchange', syncTrailerUI);
+      document.addEventListener('webkitfullscreenchange', syncTrailerUI);
+    }
+
+    /* Play only while the trailer is near the viewport; resume when it scrolls back in. */
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          trailer.inView = entry.isIntersecting;
+          if (entry.isIntersecting) tryPlayTrailer();
+          else if (!video.paused) video.pause();
+        });
+      }, { threshold: 0.2, rootMargin: '80px 0px' });
+      io.observe(frame);
+    }
+  }
+
   /* ---------- Language switch ---------- */
   function initLangSwitch() {
     document.querySelectorAll('.lang-switch button').forEach(function (btn) {
@@ -145,5 +246,6 @@
   initThemeToggle();
   initNav();
   initLangSwitch();
+  initTrailer();
   applyLang(initialLang());
 })();
