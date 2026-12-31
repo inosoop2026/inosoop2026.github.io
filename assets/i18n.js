@@ -254,7 +254,7 @@ window.INOSUP_I18N = {
     "visiton.title": "비지온",
     "visiton.sub": "VISITON",
     "visiton.line": "로컬 관광지·여행지 방문 시 지역 상권 할인 쿠폰을 지급하는 플랫폼. 여행지를 방문하면 인증하고, 주변 동네 상권에서 바로 쓰는 할인 쿠폰을 받습니다.",
-    "visiton.alt": "비지온 픽셀 아트 — 상권 지도와 위치 핀, 쿠폰",
+    "visiton.alt": "비지온(Visiton) 공식 로고",
     "visiton.status": "준비 중 · 공개 전",
     "aiwork.badge": "기획 중",
     "aiwork.genre": "AI 업무 플랫폼",
