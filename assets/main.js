@@ -1,8 +1,8 @@
-/* Innosup Co., Ltd. — site behaviour: language switch (KR/EN), theme switch, mobile nav. */
+/* Inosup Co., Ltd. — site behaviour: language switch (KR/EN), theme switch, mobile nav. */
 (function () {
   'use strict';
 
-  var I18N = window.INNOSUP_I18N || { ko: {}, en: {} };
+  var I18N = window.INOSUP_I18N || { ko: {}, en: {} };
   var LANG_KEY = 'innosup.lang';
   var THEME_KEY = 'innosup.theme';
   var root = document.documentElement;
