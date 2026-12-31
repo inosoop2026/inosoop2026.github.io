@@ -5,12 +5,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-i18n="index.meta_title">주식회사 이노숲 (Inosup Co., Ltd.) | INNOVATION FOREST · INOSUP</title>
-<meta name="description" content="주식회사 이노숲(Inosup Co., Ltd.)은 게임(GAMES), 로컬(LOCAL), AI 업무(AI WORK) 세 영역을 직접 만드는 경기도 양주시의 회사입니다. '심연의 도트 던전'을 출시·운영하고, 비지온(Visiton)과 제안서 AI를 준비하고 있습니다." data-i18n-attr="content:index.meta_desc">
+<meta name="description" content="주식회사 이노숲(Inosup Co., Ltd.)은 게임(GAMES), 로컬(LOCAL), AI 업무(AI WORK) 세 영역의 플랫폼을 직접 만드는 경기도 양주시의 회사입니다." data-i18n-attr="content:index.meta_desc">
 <meta name="theme-color" content="#050a08">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Inosup Co., Ltd.">
 <meta property="og:title" content="주식회사 이노숲 (Inosup Co., Ltd.) | INNOVATION FOREST · INOSUP" data-i18n-attr="content:index.meta_title">
-<meta property="og:description" content="주식회사 이노숲(Inosup Co., Ltd.)은 게임(GAMES), 로컬(LOCAL), AI 업무(AI WORK) 세 영역을 직접 만드는 경기도 양주시의 회사입니다. '심연의 도트 던전'을 출시·운영하고, 비지온(Visiton)과 제안서 AI를 준비하고 있습니다." data-i18n-attr="content:index.meta_desc">
+<meta property="og:description" content="주식회사 이노숲(Inosup Co., Ltd.)은 게임(GAMES), 로컬(LOCAL), AI 업무(AI WORK) 세 영역의 플랫폼을 직접 만드는 경기도 양주시의 회사입니다." data-i18n-attr="content:index.meta_desc">
 <meta name="author" content="Inosup Co., Ltd.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/style.css">
@@ -22,7 +22,7 @@
   "alternateName": "Inosup Co., Ltd.",
   "legalName": "Inosup Co., Ltd.",
   "slogan": "일상에 필요한 플랫폼을 직접 만듭니다.",
-  "description": "A company in Yangju-si, Korea, building three areas: GAMES (Abyss Pixel Dungeon, live), LOCAL (Visiton, coming soon) and AI WORK (Proposal AI, in planning).",
+  "description": "Inosup Co., Ltd. builds platforms across three areas — GAMES, LOCAL and AI WORK — from Yangju-si, Korea.",
   "email": "inosoop2026@gmail.com",
   "identifier": [
     { "@type": "PropertyValue", "propertyID": "Business Registration Number", "value": "750-87-03006" },
@@ -51,10 +51,10 @@
 
     <nav class="site-nav" id="site-nav" data-i18n-attr="aria-label:nav.aria">
       <ul>
-        <li><a href="#games">GAMES</a></li>
-        <li><a href="#local">LOCAL</a></li>
-        <li><a href="#ai-work">AI WORK</a></li>
-        <li><a href="#contact">CONTACT</a></li>
+        <li><a href="#games" data-i18n="nav.games">GAMES</a></li>
+        <li><a href="#local" data-i18n="nav.local">LOCAL</a></li>
+        <li><a href="#ai-work" data-i18n="nav.aiwork">AI WORK</a></li>
+        <li><a href="#contact" data-i18n="nav.contact_top">CONTACT</a></li>
       </ul>
     </nav>
 
@@ -73,136 +73,64 @@
 
 <main id="main">
 
-  <!-- HERO — INNOVATION FOREST wordmark + 3-area index -->
+  <!-- HERO — INNOVATION FOREST / INOSUP / one crisp subline -->
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="container hero-inner">
-      <p class="hero-kicker">INNOVATION FOREST</p>
+      <p class="hero-kicker" data-i18n="hero.kicker">INNOVATION FOREST</p>
       <h1 class="hero-word" id="hero-title">INOSUP</h1>
       <p class="hero-sub" data-i18n="hero.sub">일상에 필요한 플랫폼을 직접 만듭니다.</p>
     </div>
-    <nav class="pillar-index" data-i18n-attr="aria-label:pill.aria">
-      <div class="container">
-        <ul class="pillar-index-list">
-          <li>
-            <a href="#games">
-              <span class="pi-top"><span class="pi-num">01</span><span class="pi-name">GAMES</span><span class="state-badge state-badge--live" data-i18n="pill.live">LIVE</span></span>
-              <span class="pi-title" data-i18n="pill.games">심연의 도트 던전</span>
-            </a>
-          </li>
-          <li>
-            <a href="#local">
-              <span class="pi-top"><span class="pi-num">02</span><span class="pi-name">LOCAL</span><span class="state-badge state-badge--prep" data-i18n="pill.prep">준비 중</span></span>
-              <span class="pi-title" data-i18n="pill.local">비지온 (Visiton)</span>
-            </a>
-          </li>
-          <li>
-            <a href="#ai-work">
-              <span class="pi-top"><span class="pi-num">03</span><span class="pi-name">AI WORK</span><span class="state-badge state-badge--plan" data-i18n="pill.plan">기획 중</span></span>
-              <span class="pi-title" data-i18n="pill.ai">제안서 AI</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-    </nav>
+    <a class="hero-scroll" href="#areas" data-i18n-attr="aria-label:hero.scroll_aria">
+      <span data-i18n="hero.scroll">SCROLL</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </a>
   </section>
 
-  <!-- 01 — GAMES · LIVE -->
-  <section class="showcase showcase--abyss" id="games" aria-labelledby="abyss-title">
-    <span class="anchor-alias" id="game" aria-hidden="true"></span>
-    <div class="container showcase-inner">
-      <div class="showcase-copy">
-        <p class="showcase-meta showcase-meta--live">
-          <span class="meta-num" aria-hidden="true">01</span>
-          <span class="meta-area">GAMES</span>
-          <span class="state-badge state-badge--live" data-i18n="abyss.badge">LIVE</span>
-          <span class="meta-genre" data-i18n="abyss.genre">2D 도트 액션 로그라이크 RPG</span>
-        </p>
-        <h2 class="showcase-title" id="abyss-title" data-i18n="abyss.title">심연의 도트 던전</h2>
-        <p class="showcase-sub" data-i18n="abyss.sub">ABYSS PIXEL DUNGEON</p>
-        <p class="showcase-line" data-i18n="abyss.line">어두운 던전의 깊은 층을 내려가며 몬스터와 보스를 쓰러뜨리는 2D 도트 액션 로그라이크. 설치 없이 브라우저에서 바로 플레이하세요.</p>
+  <!-- THREE AREAS — category bands (names only; projects live on their own pages) -->
+  <div class="areas" id="areas">
+
+    <section class="cat-band cat-band--games" id="games" aria-labelledby="cat-games-title">
+      <span class="anchor-alias" id="game" aria-hidden="true"></span>
+      <div class="container cat-inner">
+        <p class="cat-num" aria-hidden="true">01</p>
+        <h2 class="showcase-title" id="cat-games-title">GAMES</h2>
+        <p class="showcase-line" data-i18n="cat.games.desc">직접 기획·개발하고 출시하는 2D 도트 게임.</p>
         <div class="showcase-actions">
-          <a class="btn btn-primary" href="https://ddibe858-code.github.io/abyss-pixel-dungeon/" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6L19 12 8 5.2Z"/></svg>
-            <span data-i18n="abyss.play_kr">한국어로 플레이</span>
-          </a>
-          <a class="btn btn-ghost" href="https://ddibe858-code.github.io/abyss-pixel-dungeon-en/" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6L19 12 8 5.2Z"/></svg>
-            <span data-i18n="abyss.play_en">Play in English</span>
-          </a>
+          <a class="btn btn-primary" href="games.html"><span data-i18n="cat.view">보기 →</span></a>
         </div>
-        <p class="showcase-fine" data-i18n="abyss.fine">무료 웹 게임 · 새 창에서 열림</p>
       </div>
+    </section>
 
-      <figure class="showcase-media trailer-frame" id="abyss-trailer">
-        <video class="trailer-video" id="trailer-video"
-               src="assets/promo-ko.mp4" data-lang="ko"
-               data-src-ko="assets/promo-ko.mp4" data-src-en="assets/promo-en.mp4"
-               poster="assets/game-cover-wide.webp"
-               width="1280" height="720"
-               autoplay muted loop playsinline preload="metadata"
-               aria-label="심연의 도트 던전 30초 트레일러 영상"
-               data-i18n-attr="aria-label:trailer.aria"></video>
-        <div class="trailer-hud">
-          <span class="trailer-tag" aria-hidden="true"><span class="trailer-rec"></span>TRAILER · 30s</span>
-          <span class="trailer-ctrls">
-            <button type="button" class="trailer-btn" id="trailer-toggle" data-paused="false" aria-label="트레일러 일시정지">
-              <svg class="ico-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1"/><rect x="13.5" y="5" width="4" height="14" rx="1"/></svg>
-              <svg class="ico-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6L19 12 8 5.2Z"/></svg>
-            </button>
-            <button type="button" class="trailer-btn" id="trailer-full" data-fs="false" aria-label="트레일러 전체 화면으로 보기">
-              <svg class="ico-fs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
-              <svg class="ico-fs-exit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>
-            </button>
-          </span>
+    <section class="cat-band cat-band--local" id="local" aria-labelledby="cat-local-title">
+      <span class="anchor-alias" id="solutions" aria-hidden="true"></span>
+      <div class="container cat-inner">
+        <p class="cat-num" aria-hidden="true">02</p>
+        <h2 class="showcase-title" id="cat-local-title">LOCAL</h2>
+        <p class="showcase-line" data-i18n="cat.local.desc">동네 가게와 지역 생활을 잇는 로컬 플랫폼.</p>
+        <div class="showcase-actions">
+          <a class="btn btn-primary" href="local.html"><span data-i18n="cat.view">보기 →</span></a>
         </div>
-      </figure>
-    </div>
-  </section>
-
-  <!-- 02 — LOCAL · 준비 중 -->
-  <section class="showcase showcase--local" id="local" aria-labelledby="local-title">
-    <span class="anchor-alias" id="solutions" aria-hidden="true"></span>
-    <div class="container showcase-grid showcase-grid--rev">
-      <figure class="showcase-art">
-        <img src="assets/visiton-art.svg" alt="비지온 픽셀 아트 — 상권 지도와 위치 핀, 쿠폰" width="640" height="384" loading="lazy" decoding="async" data-i18n-attr="alt:visiton.alt">
-      </figure>
-      <div class="showcase-copy">
-        <p class="showcase-meta showcase-meta--prep">
-          <span class="meta-num" aria-hidden="true">02</span>
-          <span class="meta-area">LOCAL</span>
-          <span class="state-badge state-badge--prep" data-i18n="visiton.badge">준비 중</span>
-          <span class="meta-genre" data-i18n="visiton.genre">지역 상권 방문 인증·할인 플랫폼</span>
-        </p>
-        <h2 class="showcase-title" id="local-title" data-i18n="visiton.title">비지온</h2>
-        <p class="showcase-sub" data-i18n="visiton.sub">VISITON</p>
-        <p class="showcase-line" data-i18n="visiton.line">지역 상권 방문 인증·할인 플랫폼. 동네 가게를 방문하면 인증하고, 그 자리에서 할인 쿠폰을 받습니다. 양주시 남면 신산리를 시작으로 준비하고 있습니다.</p>
-        <p class="showcase-status"><span class="status-key" data-i18n="visiton.status">양주시 남면 신산리에서 먼저 준비 중</span></p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- 03 — AI WORK · 기획 중 -->
-  <section class="showcase showcase--aiwork" id="ai-work" aria-labelledby="aiwork-title">
-    <div class="container aiwork-inner">
-      <p class="showcase-meta showcase-meta--plan">
-        <span class="meta-num" aria-hidden="true">03</span>
-        <span class="meta-area">AI WORK</span>
-        <span class="state-badge state-badge--plan" data-i18n="aiwork.badge">기획 중</span>
-        <span class="meta-genre" data-i18n="aiwork.genre">AI 업무 플랫폼</span>
-      </p>
-      <h2 class="showcase-title" id="aiwork-title" data-i18n="aiwork.title">제안서 AI</h2>
-      <p class="showcase-sub" data-i18n="aiwork.sub">PROPOSAL AI</p>
-      <p class="showcase-line" data-i18n="aiwork.line">일하는 방식을 바꾸는 AI 업무 플랫폼. 현직 제안서 기획자의 노하우를 담아, 제안서 작성과 검토를 자동화합니다.</p>
-      <p class="showcase-status"><span class="status-key" data-i18n="aiwork.status">기획 단계 · 공개 전</span></p>
-    </div>
-  </section>
+    <section class="cat-band cat-band--aiwork" id="ai-work" aria-labelledby="cat-aiwork-title">
+      <div class="container cat-inner">
+        <p class="cat-num" aria-hidden="true">03</p>
+        <h2 class="showcase-title" id="cat-aiwork-title">AI WORK</h2>
+        <p class="showcase-line" data-i18n="cat.aiwork.desc">일하는 방식을 바꾸는 AI 업무 플랫폼.</p>
+        <div class="showcase-actions">
+          <a class="btn btn-primary" href="ai-work.html"><span data-i18n="cat.view">보기 →</span></a>
+        </div>
+      </div>
+    </section>
+
+  </div>
 
   <!-- BOLD STATEMENT QUOTE BAND -->
   <section class="statement" id="about" aria-labelledby="statement-quote">
     <div class="container">
-      <p class="statement-kicker">INNOVATION FOREST</p>
-      <h2 class="statement-quote" id="statement-quote" data-i18n-html="statement.quote">“일상에 필요한 플랫폼을<br>직접 만듭니다.”</h2>
+      <h2 class="statement-quote" id="statement-quote" data-i18n-html="statement.quote">“일상에 필요한<br>플랫폼을 직접 만듭니다.”</h2>
     </div>
   </section>
 
@@ -238,7 +166,6 @@
       <h2 id="contact-title" data-i18n="contact.title">함께 만들고 싶은 일이 있나요?</h2>
       <p class="contact-line" data-i18n="contact.line">게임 퍼블리싱, 협업, 제휴 문의를 이메일로 보내주세요.</p>
       <a class="btn btn-primary btn-mail" href="mailto:inosoop2026@gmail.com">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
         <span>inosoop2026@gmail.com</span>
       </a>
     </div>

@@ -22,7 +22,7 @@
   function initialLang() {
     try {
       var q = new URLSearchParams(location.search).get('lang');
-      if (q === 'en' || q === 'ko') return q;
+      if (q === 'en' || q === 'ko') { store(LANG_KEY, q); return q; }
     } catch (e) { /* ignore */ }
     var saved = read(LANG_KEY);
     if (saved === 'en' || saved === 'ko') return saved;
