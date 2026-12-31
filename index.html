@@ -1,32 +1,19 @@
 <!DOCTYPE html>
-<html lang="ko" data-theme="light">
+<html lang="ko" data-theme="dark">
 <head>
 <!-- GOOGLE_SITE_VERIFICATION -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-i18n="index.meta_title">주식회사 이노숲 | 2D 도트 게임 스튜디오 · Innosup Co., Ltd.</title>
-<meta name="description" content="주식회사 이노숲(Innosup Co., Ltd.)은 경기도 양주시의 인디 게임 스튜디오입니다. 2D 도트 액션 로그라이크 '심연의 도트 던전(Abyss Pixel Dungeon)'을 직접 개발·운영합니다." data-i18n-attr="content:index.meta_desc">
-<meta name="theme-color" content="#052a1f">
+<title data-i18n="index.meta_title">주식회사 이노숲 | 2D 도트 게임 스튜디오 · INNOSUP</title>
+<meta name="description" content="주식회사 이노숲(Innosup Co., Ltd.)은 경기도 양주시의 2D 도트 게임 스튜디오입니다. '심연의 도트 던전(Abyss Pixel Dungeon)'을 직접 개발·운영합니다." data-i18n-attr="content:index.meta_desc">
+<meta name="theme-color" content="#050a08">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Innosup Co., Ltd.">
-<meta property="og:title" content="주식회사 이노숲 | 2D 도트 게임 스튜디오 · Innosup Co., Ltd." data-i18n-attr="content:index.meta_title">
-<meta property="og:description" content="주식회사 이노숲(Innosup Co., Ltd.)은 경기도 양주시의 인디 게임 스튜디오입니다. 2D 도트 액션 로그라이크 '심연의 도트 던전(Abyss Pixel Dungeon)'을 직접 개발·운영합니다." data-i18n-attr="content:index.meta_desc">
+<meta property="og:title" content="주식회사 이노숲 | 2D 도트 게임 스튜디오 · INNOSUP" data-i18n-attr="content:index.meta_title">
+<meta property="og:description" content="주식회사 이노숲(Innosup Co., Ltd.)은 경기도 양주시의 2D 도트 게임 스튜디오입니다. '심연의 도트 던전(Abyss Pixel Dungeon)'을 직접 개발·운영합니다." data-i18n-attr="content:index.meta_desc">
 <meta name="author" content="Innosup Co., Ltd.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/style.css">
-<script>
-  (function () {
-    try {
-      var t = localStorage.getItem('innosup.theme');
-      if (t !== 'dark' && t !== 'light') {
-        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-      }
-      document.documentElement.dataset.theme = t;
-    } catch (e) {
-      document.documentElement.dataset.theme = 'light';
-    }
-  })();
-</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -34,7 +21,7 @@
   "name": "주식회사 이노숲",
   "alternateName": "Innosup Co., Ltd.",
   "legalName": "Innosup Co., Ltd.",
-  "description": "Indie game studio in Yangju-si, Korea — creator of the 2D pixel-art action roguelike Abyss Pixel Dungeon.",
+  "description": "A 2D pixel game studio in Yangju-si, Korea — creator of the 2D pixel-art action roguelike Abyss Pixel Dungeon.",
   "email": "inosoop2026@gmail.com",
   "identifier": [
     { "@type": "PropertyValue", "propertyID": "Business Registration Number", "value": "750-87-03006" },
@@ -51,26 +38,22 @@
 }
 </script>
 </head>
-<body>
+<body class="home">
 
 <a class="skip-link" href="#main" data-i18n="a11y.skip">본문으로 바로가기</a>
 
 <header class="site-header" id="top">
   <div class="container header-inner">
     <a class="brand" href="#top" data-i18n-attr="aria-label:brand.home_aria">
-      <img src="assets/favicon.svg" alt="" width="34" height="34">
-      <span class="brand-text">
-        <span class="brand-name" data-i18n="brand.name">이노숲</span>
-        <span class="brand-sub" data-i18n="brand.sub">Innosup Co., Ltd.</span>
-      </span>
+      <img src="assets/favicon.svg" alt="" width="28" height="28">
+      <span class="brand-name">INNOSUP</span>
     </a>
 
     <nav class="site-nav" id="site-nav" data-i18n-attr="aria-label:nav.aria">
       <ul>
-        <li><a href="#game" data-i18n="nav.game">게임</a></li>
-        <li><a href="#about" data-i18n="nav.about">회사 소개</a></li>
-        <li><a href="#solutions" data-i18n="nav.solutions">디지털 사업</a></li>
-        <li><a href="#contact" data-i18n="nav.contact">문의</a></li>
+        <li><a href="#game">GAMES</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#contact">CONTACT</a></li>
       </ul>
     </nav>
 
@@ -79,10 +62,6 @@
         <button type="button" data-lang="ko" aria-pressed="true" lang="ko">KR</button>
         <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
       </div>
-      <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-label="다크 모드로 전환">
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-      </button>
       <button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기">
         <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -93,226 +72,124 @@
 
 <main id="main">
 
-  <!-- HERO — indie game studio first -->
+  <!-- HERO — huge wordmark + one crisp subline -->
   <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg" aria-hidden="true"></div>
     <div class="container hero-inner">
-      <div class="hero-copy">
-        <span class="hero-badge" data-i18n="hero.badge">주식회사 이노숲 · Indie Game Studio</span>
-        <h1 id="hero-title" data-i18n-html="hero.title_html">손끝에 꽂히는 <span class="grad">2D 도트 액션 게임</span>을 만듭니다</h1>
-        <p class="hero-lead" data-i18n="hero.lead">주식회사 이노숲(Innosup Co., Ltd.)은 경기도 양주시에 자리한 인디 게임 스튜디오입니다. 직접 기획·개발한 2D 도트 액션 로그라이크 '심연의 도트 던전(Abyss Pixel Dungeon)'을 웹에서 서비스하고 있으며, Google Play 출시를 준비하고 있습니다.</p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="#game" data-i18n="hero.cta1">게임 살펴보기</a>
-          <a class="btn btn-outline" href="https://ddibe858-code.github.io/abyss-pixel-dungeon/" target="_blank" rel="noopener" data-i18n="hero.cta2">무료로 플레이</a>
+      <h1 class="hero-word" id="hero-title">INNOSUP</h1>
+      <p class="hero-sub" data-i18n="hero.sub">유저와 소통하는 2D 도트 게임 스튜디오</p>
+    </div>
+    <a class="hero-scroll" href="#game" data-i18n-attr="aria-label:hero.scroll_aria">
+      <span data-i18n="hero.scroll">SCROLL</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </a>
+  </section>
+
+  <!-- BANNER 1 — LIVE GAME -->
+  <section class="showcase showcase--abyss" id="game" aria-labelledby="abyss-title">
+    <div class="container showcase-inner">
+      <div class="showcase-copy">
+        <p class="showcase-meta showcase-meta--live"><span class="status-dot" aria-hidden="true"></span><span data-i18n="abyss.badge">LIVE</span><span class="meta-sep" aria-hidden="true">/</span><span class="meta-genre" data-i18n="abyss.genre">2D 도트 액션 로그라이크 RPG</span></p>
+        <h2 class="showcase-title" id="abyss-title" data-i18n="abyss.title">심연의 도트 던전</h2>
+        <p class="showcase-sub" data-i18n="abyss.sub">ABYSS PIXEL DUNGEON</p>
+        <p class="showcase-line" data-i18n="abyss.line">어두운 던전의 깊은 층을 내려가며 몬스터와 보스를 쓰러뜨리는 2D 도트 액션 로그라이크. 설치 없이 브라우저에서 바로 플레이하세요.</p>
+        <div class="showcase-actions">
+          <a class="btn btn-primary" href="https://ddibe858-code.github.io/abyss-pixel-dungeon/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6L19 12 8 5.2Z"/></svg>
+            <span data-i18n="abyss.play_kr">한국어로 플레이</span>
+          </a>
+          <a class="btn btn-ghost" href="https://ddibe858-code.github.io/abyss-pixel-dungeon-en/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6L19 12 8 5.2Z"/></svg>
+            <span data-i18n="abyss.play_en">Play in English</span>
+          </a>
         </div>
-        <ul class="hero-chips">
-          <li data-i18n="hero.chip1">2D 픽셀 액션 로그라이크</li>
-          <li data-i18n="hero.chip2">HTML5 · Web</li>
-          <li data-i18n="hero.chip3">Google Play 출시 준비 중</li>
-        </ul>
+        <p class="showcase-fine" data-i18n="abyss.fine">무료 웹 게임 · 새 창에서 열림</p>
       </div>
-      <figure class="hero-shot">
-        <img src="assets/game-cover-wide.webp" alt="심연의 도트 던전(Abyss Pixel Dungeon) 키 아트 — 검을 든 도트 모험가와 슬라임" width="960" height="540" data-i18n-attr="alt:hero.art_alt">
-        <span class="live-tag" data-i18n="hero.live_tag">지금 무료 플레이</span>
-        <figcaption data-i18n="hero.art_caption">심연의 도트 던전 — Abyss Pixel Dungeon</figcaption>
+    </div>
+  </section>
+
+  <!-- BANNER 2 — IN DEVELOPMENT -->
+  <section class="showcase showcase--miner" id="miner" aria-labelledby="miner-title">
+    <div class="container showcase-grid">
+      <div class="showcase-copy">
+        <p class="showcase-meta showcase-meta--dev"><span class="status-dot" aria-hidden="true"></span><span data-i18n="miner.badge">개발 중</span><span class="meta-sep" aria-hidden="true">/</span><span class="meta-genre" data-i18n="miner.genre">2D 도트 광부 어드벤처</span></p>
+        <h2 class="showcase-title" id="miner-title" data-i18n="miner.title">깊은 굴 광부</h2>
+        <p class="showcase-sub" data-i18n="miner.sub">DEEP SHAFT MINER</p>
+        <p class="showcase-line" data-i18n="miner.line">힐링 마을과 2D 도트 광부 어드벤처. 땅속 깊은 굴을 캐며 마을을 하나씩 가꾸는 잔잔한 게임입니다.</p>
+        <p class="showcase-status"><span class="status-key" data-i18n="miner.note">출시 준비 중</span></p>
+      </div>
+      <figure class="showcase-art miner-art">
+        <img src="assets/miner-art.svg" alt="깊은 굴 광부 픽셀 아트 — 지상 마을 아래 갱도와 광부, 보석들" width="704" height="512" loading="lazy" data-i18n-attr="alt:miner.alt">
       </figure>
     </div>
   </section>
 
-  <!-- FEATURED GAME -->
-  <section class="section" id="game" aria-labelledby="products-title">
-    <div class="container">
-      <div class="section-head">
-        <span class="kicker" data-i18n="products.kicker">FEATURED GAME</span>
-        <h2 id="products-title" data-i18n="products.title">대표 게임</h2>
-        <p class="section-lead" data-i18n="products.lead">이노숲이 직접 기획·개발하고 운영하는 첫 번째 타이틀입니다.</p>
+  <!-- BANNER 3 — DIGITAL PLATFORM -->
+  <section class="showcase showcase--visiton" id="solutions" aria-labelledby="visiton-title">
+    <div class="container showcase-grid showcase-grid--rev">
+      <div class="showcase-copy">
+        <p class="showcase-meta showcase-meta--digital"><span class="status-dot" aria-hidden="true"></span><span data-i18n="visiton.badge">DIGITAL PLATFORM</span></p>
+        <h2 class="showcase-title" id="visiton-title" data-i18n="visiton.title">비지온</h2>
+        <p class="showcase-sub" data-i18n="visiton.sub">VISITON</p>
+        <p class="showcase-line" data-i18n="visiton.line">지역 상권 방문 인증 &amp; 문화관광 디지털 플랫폼. 방문 인증 한 번으로 동네 가게와 문화관광을 이어줍니다.</p>
+        <p class="showcase-status"><span class="status-key" data-i18n="visiton.status">양주시 남면 신산리 파일럿</span></p>
       </div>
-
-      <article class="product-featured">
-        <div class="cover">
-          <img src="assets/game-cover.webp" alt="심연의 도트 던전 — 검을 든 모험가와 슬라임" width="520" height="520" loading="lazy">
-        </div>
-        <div class="product-body">
-          <ul class="tags">
-            <li data-i18n="game.tag1">2D 픽셀 액션 로그라이크</li>
-            <li data-i18n="game.tag2">HTML5 / Web</li>
-            <li class="tag-gold" data-i18n="game.tag3">Google Play 출시 준비 중</li>
-          </ul>
-          <h3 data-i18n="game.name">심연의 도트 던전</h3>
-          <p class="product-sub" data-i18n="game.sub">Abyss Pixel Dungeon</p>
-          <p class="desc" data-i18n="game.desc">어두운 던전의 깊은 층을 내려가며 몬스터와 보스를 쓰러뜨리는 2D 도트 액션 로그라이크 RPG입니다. 설치 없이 브라우저에서 바로 플레이할 수 있고, 한국어와 영어 버전을 모두 제공합니다. Google Play 모바일 출시를 준비하고 있습니다.</p>
-          <ul class="feature-list">
-            <li data-i18n="game.f1">브라우저에서 바로 실행 — 설치 불필요</li>
-            <li data-i18n="game.f2">층마다 달라지는 몬스터·보스와 장비 성장</li>
-            <li data-i18n="game.f3">한국어·English 모두 지원</li>
-          </ul>
-          <div class="product-actions">
-            <a class="btn btn-primary" href="https://ddibe858-code.github.io/abyss-pixel-dungeon/" target="_blank" rel="noopener" data-i18n="game.cta_kr">한국어 버전 플레이</a>
-            <a class="btn btn-outline" href="https://ddibe858-code.github.io/abyss-pixel-dungeon-en/" target="_blank" rel="noopener" data-i18n="game.cta_en">Play in English</a>
-            <span class="fine" data-i18n="game.meta">무료 웹 게임 · 새 창에서 열림</span>
-          </div>
-        </div>
-      </article>
-
-      <dl class="facts">
-        <div class="fact">
-          <dt data-i18n="game.fact1_t">장르</dt>
-          <dd data-i18n="game.fact1_v">2D 픽셀 액션 로그라이크 RPG</dd>
-        </div>
-        <div class="fact">
-          <dt data-i18n="game.fact2_t">플랫폼</dt>
-          <dd data-i18n="game.fact2_v">HTML5 웹 (PC·모바일 브라우저) · Google Play 출시 준비 중</dd>
-        </div>
-        <div class="fact">
-          <dt data-i18n="game.fact3_t">지원 언어</dt>
-          <dd data-i18n="game.fact3_v">한국어 · English</dd>
-        </div>
-      </dl>
+      <figure class="showcase-art visiton-art">
+        <img src="assets/visiton-art.svg" alt="비지온 픽셀 지도 아트 — 상권 지도와 위치 핀, 쿠폰" width="640" height="384" loading="lazy" data-i18n-attr="alt:visiton.alt">
+      </figure>
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section class="section section-soft" id="about" aria-labelledby="about-title">
+  <!-- BOLD STATEMENT QUOTE BAND -->
+  <section class="statement" id="about" aria-labelledby="statement-quote">
     <div class="container">
-      <div class="about-grid">
-        <div>
-          <span class="kicker" data-i18n="about.kicker">ABOUT INNOSUP</span>
-          <h2 id="about-title" data-i18n="about.title">게임을 먼저 만드는 스튜디오, 이노숲</h2>
-        </div>
-        <div class="about-copy">
-          <p data-i18n="about.p1">주식회사 이노숲은 경기도 양주시에 기반을 둔 인디 게임 스튜디오입니다. 기획부터 아트, 개발, 운영까지 직접 손으로 만들며, 누구나 설치 없이 바로 즐길 수 있는 2D 도트 액션 게임을 만듭니다.</p>
-          <p data-i18n="about.p2">게임과 함께, 현장에서 쓰이는 디지털 소프트웨어도 만듭니다. 상권 방문 인증 플랫폼 '비지온'과 상권활성화·문화관광 프로젝트가 그 결과물이며, 게임 개발에서 쌓은 기술과 노하우를 지역의 문제를 푸는 데에도 쓰고 있습니다.</p>
-        </div>
-      </div>
-
-      <div class="pillars">
-        <article class="card">
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="11" rx="4.5"/><path d="M7 10.5v4M5 12.5h4"/><path d="M15.5 11.5h.01M18 13.5h.01" stroke-width="2.6"/></svg>
-          </div>
-          <h3 data-i18n="pillar1.title">게임 개발</h3>
-          <p data-i18n="pillar1.body">자체 IP 2D 도트 액션 게임 '심연의 도트 던전'을 기획·개발·운영합니다. HTML5 웹 게임으로 지금 바로 플레이할 수 있고, Google Play 모바일 출시를 준비하고 있습니다.</p>
-        </article>
-        <article class="card">
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 9.5 5 4h14l1.5 5.5"/><path d="M4.5 9.5V20h15V9.5"/><path d="M9 20v-5.5h6V20"/><path d="M3.5 9.5h17"/></svg>
-          </div>
-          <h3 data-i18n="pillar2.title">디지털 소프트웨어</h3>
-          <p data-i18n="pillar2.body">상권 방문 인증·지역 할인쿠폰 플랫폼 '비지온(Visiton)'처럼 실제 서비스로 쓰이는 소프트웨어를 만듭니다. 첫 실증 지역은 양주시 남면 신산리 상권입니다.</p>
-        </article>
-        <article class="card">
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1.5a2.5 2.5 0 0 0 0 5V16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1.5a2.5 2.5 0 0 0 0-5Z"/><path d="M14 7.5v9" stroke-dasharray="2 2.4"/></svg>
-          </div>
-          <h3 data-i18n="pillar3.title">문화관광·지역 프로젝트</h3>
-          <p data-i18n="pillar3.body">트레일런, 지역 페스타, SNS 홍보 등 지역의 매력을 알리는 문화관광 프로젝트의 기획과 실행에 참여해 왔습니다.</p>
-        </article>
-      </div>
+      <h2 class="statement-quote" id="statement-quote" data-i18n-html="statement.quote">“유저와 소통하는<br>2D 도트 게임 스튜디오”</h2>
     </div>
   </section>
 
-  <!-- OTHER DIGITAL PROJECTS (secondary) -->
-  <section class="section" id="solutions" aria-labelledby="solutions-title">
+  <!-- 3-COLUMN CORE STRENGTHS -->
+  <section class="strengths" aria-labelledby="strengths-title">
     <div class="container">
-      <div class="section-head">
-        <span class="kicker" data-i18n="solutions.kicker">OTHER DIGITAL PROJECTS</span>
-        <h2 id="solutions-title" data-i18n="solutions.title">그 외 디지털 사업</h2>
-        <p class="section-lead" data-i18n="solutions.lead">게임 밖에서도 현장에 필요한 소프트웨어와 지역 프로젝트를 함께 만들어 왔습니다.</p>
-      </div>
-
-      <div class="product-grid">
-        <article class="product-card">
-          <div class="product-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
-          </div>
-          <ul class="tags">
-            <li data-i18n="visiton.tag1">상권 방문 인증</li>
-            <li data-i18n="visiton.tag2">지역 할인쿠폰</li>
-            <li data-i18n="visiton.tag3">상권 활성화</li>
-          </ul>
-          <h3 data-i18n="visiton.name">비지온 (Visiton)</h3>
-          <p class="desc" data-i18n="visiton.desc">지역 상권을 방문하고 인증하면 5,000원 할인쿠폰을 받을 수 있는 상권 방문 인증·지역 쿠폰 플랫폼입니다. 양주시 남면 신산리 상권을 첫 파일럿으로 실증하고 있습니다.</p>
-          <div class="foot">
-            <span class="status" data-i18n="visiton.status">양주시 남면 신산리 파일럿</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17 9 5 9-5" opacity=".55"/></svg>
-          </div>
-          <ul class="tags">
-            <li data-i18n="proj.tag1">문화관광 콘텐츠</li>
-            <li data-i18n="proj.tag2">지역 축제</li>
-            <li data-i18n="proj.tag3">디지털 행정</li>
-          </ul>
-          <h3 data-i18n="proj.name">상권활성화·문화관광 프로젝트</h3>
-          <p class="desc" data-i18n="proj.desc">지역 축제와 트레일런, SNS 홍보부터 상인회·상권을 위한 디지털 행정 도구까지. 현장의 문제를 풀어내는 상권활성화·문화관광 프로젝트를 수행합니다.</p>
-          <div class="foot">
-            <span class="status" data-i18n="proj.status">기획·운영</span>
-          </div>
-        </article>
-      </div>
-
-      <h3 class="subhead" data-i18n="projects.title">프로젝트 경험</h3>
-      <ol class="projects-list">
-        <li class="project-row">
-          <span class="project-num" aria-hidden="true">01</span>
-          <div>
-            <h4 data-i18n="proj1.name">너랑나랑노랑 트레일런</h4>
-            <p data-i18n="proj1.desc">지역 트레일런 행사 프로젝트</p>
-          </div>
-          <span class="project-tag" data-i18n="proj1.tag">트레일런</span>
+      <h2 class="sr-only" id="strengths-title" data-i18n="strengths.title">이노숲의 강점</h2>
+      <ul class="strength-grid">
+        <li class="strength">
+          <span class="strength-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><rect x="6" y="6" width="16" height="16" rx="2"/><rect x="26" y="6" width="16" height="16" rx="2" fill="currentColor" fill-opacity=".14"/><rect x="6" y="26" width="16" height="16" rx="2" fill="currentColor" fill-opacity=".14"/><rect x="26" y="26" width="16" height="16" rx="2"/></svg>
+          </span>
+          <p class="strength-tag" data-i18n="s1.tag">CUSTOM PIPELINE</p>
+          <h3 data-i18n="s1.title">자체 프레임워크</h3>
+          <p class="strength-desc" data-i18n="s1.desc">빠른 업데이트와 일관된 2D 도트 리소스 관리</p>
         </li>
-        <li class="project-row">
-          <span class="project-num" aria-hidden="true">02</span>
-          <div>
-            <h4 data-i18n="proj2.name">양주시 덕정 글로벌페스타</h4>
-            <p data-i18n="proj2.desc">양주시 덕정 지역 페스타 프로젝트</p>
-          </div>
-          <span class="project-tag" data-i18n="proj2.tag">지역 페스타</span>
+        <li class="strength">
+          <span class="strength-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="18"/><path d="M6 24h36"/><path d="M24 6c5 5 7.5 11.4 7.5 18S29 37 24 42c-5-5-7.5-11.4-7.5-18S19 11 24 6Z"/></svg>
+          </span>
+          <p class="strength-tag" data-i18n="s2.tag">GLOBAL LAUNCH</p>
+          <h3 data-i18n="s2.title">글로벌 서비스</h3>
+          <p class="strength-desc" data-i18n="s2.desc">웹(Poki·CrazyGames)·Google Play·App Store 멀티 플랫폼 전개</p>
         </li>
-        <li class="project-row">
-          <span class="project-num" aria-hidden="true">03</span>
-          <div>
-            <h4 data-i18n="proj3.name">제주도 서귀포시 플레이사계 SNS 홍보</h4>
-            <p data-i18n="proj3.desc">제주 서귀포시 '플레이사계' SNS 홍보 프로젝트</p>
-          </div>
-          <span class="project-tag" data-i18n="proj3.tag">SNS 홍보</span>
+        <li class="strength">
+          <span class="strength-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5.5c2 8.6 4.9 11.5 13.5 13.5-8.6 2-11.5 4.9-13.5 13.5-2-8.6-4.9-11.5-13.5-13.5 8.6-2 11.5-4.9 13.5-13.5Z"/><path d="M37 30c1 4 2.2 5.2 6.2 6.2-4 1-5.2 2.2-6.2 6.2-1-4-2.2-5.2-6.2-6.2 4-1 5.2-2.2 6.2-6.2Z"/><path d="M11.5 32.5c.7 2.8 1.6 3.7 4.4 4.4-2.8.7-3.7 1.6-4.4 4.4-.7-2.8-1.6-3.7-4.4-4.4 2.8-.7 3.7-1.6 4.4-4.4Z"/></svg>
+          </span>
+          <p class="strength-tag" data-i18n="s3.tag">ORIGINAL IP</p>
+          <h3 data-i18n="s3.title">오리지널 게임 개발</h3>
+          <p class="strength-desc" data-i18n="s3.desc">직접 기획·개발하는 2D 도트 액션·힐링 게임</p>
         </li>
-      </ol>
-      <p class="projects-note" data-i18n="projects.note">세부 내용은 이메일로 문의해 주시면 안내드립니다.</p>
+      </ul>
     </div>
   </section>
 
   <!-- CONTACT -->
-  <section class="contact-section" id="contact" aria-labelledby="contact-title">
+  <section class="contact-band" id="contact" aria-labelledby="contact-title">
     <div class="container">
-      <div class="contact-card">
-        <div>
-          <span class="kicker" data-i18n="contact.kicker">CONTACT</span>
-          <h2 id="contact-title" data-i18n="contact.title">함께 만들고 싶은 일이 있으신가요?</h2>
-          <p class="lead" data-i18n="contact.lead">게임 퍼블리싱, 포트폴리오 요청, 프로젝트 문의, 협업 제안을 아래 이메일로 보내주세요.</p>
-          <a class="btn btn-primary" href="mailto:inosoop2026@gmail.com" data-i18n="contact.btn">이메일 보내기</a>
-        </div>
-        <dl class="contact-facts">
-          <div>
-            <dt data-i18n="biz.email_label">이메일</dt>
-            <dd><a href="mailto:inosoop2026@gmail.com">inosoop2026@gmail.com</a></dd>
-          </div>
-          <div>
-            <dt data-i18n="biz.address_label">주소</dt>
-            <dd data-i18n="biz.address_val">경기도 양주시 화합로 1710번길 12, 4층 425호 (11465)</dd>
-          </div>
-          <div>
-            <dt data-i18n="biz.ceo_label">대표</dt>
-            <dd data-i18n="biz.ceo_val">문소연 (MOON SOYEON)</dd>
-          </div>
-          <div>
-            <dt data-i18n="biz.brn_label">사업자등록번호</dt>
-            <dd>750-87-03006</dd>
-          </div>
-        </dl>
-      </div>
+      <p class="contact-kicker" data-i18n="contact.kicker">CONTACT</p>
+      <h2 id="contact-title" data-i18n="contact.title">함께 만들고 싶은 일이 있나요?</h2>
+      <p class="contact-line" data-i18n="contact.line">게임 퍼블리싱, 협업, 포트폴리오 문의를 이메일로 보내주세요.</p>
+      <a class="btn btn-primary btn-mail" href="mailto:inosoop2026@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+        <span>inosoop2026@gmail.com</span>
+      </a>
     </div>
   </section>
 
@@ -320,50 +197,24 @@
 
 <footer class="site-footer">
   <div class="container">
-    <div class="footer-main">
-      <div class="footer-brand">
-        <a class="brand" href="#top" data-i18n-attr="aria-label:brand.home_aria">
-          <img src="assets/favicon.svg" alt="" width="34" height="34">
-          <span class="brand-text">
-            <span class="brand-name" data-i18n="brand.name">이노숲</span>
-            <span class="brand-sub" data-i18n="brand.sub">Innosup Co., Ltd.</span>
-          </span>
-        </a>
-        <p class="footer-desc" data-i18n="footer.desc">2D 도트 액션 게임을 만드는, 경기도 양주시의 인디 게임 스튜디오입니다.</p>
-      </div>
-
-      <div class="footer-col">
-        <h4 data-i18n="footer.col_company">바로가기</h4>
-        <ul>
-          <li><a href="#game" data-i18n="nav.game">게임</a></li>
-          <li><a href="#about" data-i18n="nav.about">회사 소개</a></li>
-          <li><a href="#solutions" data-i18n="nav.solutions">디지털 사업</a></li>
-          <li><a href="#contact" data-i18n="nav.contact">문의</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h4 data-i18n="footer.col_legal">법적 고지</h4>
-        <ul>
-          <li><a href="privacy.html" data-i18n="footer.privacy">개인정보처리방침</a></li>
-          <li><a href="terms.html" data-i18n="footer.terms">이용약관</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h4 data-i18n="footer.col_biz">사업자 정보</h4>
-        <dl class="biz-list">
-          <div><dt data-i18n="biz.name_label">상호</dt><dd data-i18n="biz.name_val">주식회사 이노숲 · Innosup Co., Ltd.</dd></div>
-          <div><dt data-i18n="biz.ceo_label">대표</dt><dd data-i18n="biz.ceo_val">문소연 (MOON SOYEON)</dd></div>
-          <div><dt data-i18n="biz.brn_label">사업자등록번호</dt><dd>750-87-03006</dd></div>
-          <div><dt data-i18n="biz.duns_label">D-U-N-S 번호</dt><dd>963319787</dd></div>
-          <div><dt data-i18n="biz.address_label">주소</dt><dd data-i18n="biz.address_val">경기도 양주시 화합로 1710번길 12, 4층 425호 (11465)</dd></div>
-          <div><dt data-i18n="biz.email_label">이메일</dt><dd><a href="mailto:inosoop2026@gmail.com">inosoop2026@gmail.com</a></dd></div>
-        </dl>
-      </div>
+    <div class="home-footer-top">
+      <span class="home-footer-logo">INNOSUP</span>
+      <p class="home-footer-meta">
+        <span data-i18n="biz.name_val">주식회사 이노숲 · Innosup Co., Ltd.</span>
+        <span class="sep" aria-hidden="true">|</span>
+        <span><span data-i18n="biz.ceo_label">대표</span>: <span data-i18n="biz.ceo_val">문소연 (MOON SOYEON)</span></span>
+        <span class="sep" aria-hidden="true">|</span>
+        <span><span data-i18n="biz.brn_label">사업자등록번호</span>: 750-87-03006</span>
+        <span class="sep" aria-hidden="true">|</span>
+        <span>D-U-N-S: 963319787</span>
+        <span class="sep" aria-hidden="true">|</span>
+        <span data-i18n="biz.address_val">경기도 양주시 화합로 1710번길 12, 4층 425호 (11465)</span>
+        <span class="sep" aria-hidden="true">|</span>
+        <a href="mailto:inosoop2026@gmail.com">inosoop2026@gmail.com</a>
+      </p>
     </div>
 
-    <div class="footer-bottom">
+    <div class="home-footer-bottom">
       <span>© 2026 Innosup Co., Ltd. <span data-i18n="footer.rights">All rights reserved.</span></span>
       <nav class="legal" data-i18n-attr="aria-label:footer.legal_aria">
         <a href="privacy.html" data-i18n="footer.privacy">개인정보처리방침</a>
