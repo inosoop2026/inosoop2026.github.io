@@ -12,6 +12,19 @@
 <meta property="og:description" content="주식회사 이노숲(Inosup Co., Ltd.)의 개인정보처리방침입니다." data-i18n-attr="content:pp.meta_desc">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/style.css">
+<style>
+/* privacy.html v1.1 전용 — 국외 이전·처리 위탁 표 */
+.legal-table-wrap { margin: 4px 0 18px; overflow-x: auto; border: 1px solid var(--border); border-radius: 14px; background: var(--surface-2); -webkit-overflow-scrolling: touch; }
+.legal-table { width: 100%; min-width: 720px; border-collapse: collapse; font-size: .85rem; line-height: 1.6; }
+.legal-table th, .legal-table td { padding: 12px 14px; text-align: left; vertical-align: top; border-top: 1px solid var(--border); word-break: keep-all; }
+.legal-table thead th { border-top: 0; color: var(--accent-ink); font-size: .8rem; font-weight: 700; background: rgba(127, 127, 127, .07); white-space: nowrap; }
+.legal-table tbody td { color: var(--text-2); }
+.legal-table tbody td:first-child { color: var(--text); font-weight: 700; }
+.legal-table tbody td:nth-child(1) { min-width: 150px; }
+.legal-table tbody td:nth-child(2) { min-width: 150px; }
+.legal-table tbody td:nth-child(4) { min-width: 110px; }
+@media (max-width: 640px) { .legal-table { min-width: 640px; font-size: .8rem; } }
+</style>
 <script>
   (function () {
     try {
@@ -74,8 +87,9 @@
       <h1 data-i18n="pp.title">개인정보처리방침</h1>
       <p class="lead" data-i18n="pp.subtitle">주식회사 이노숲(영문: Inosup Co., Ltd.)은 모바일·웹 게임과 디지털 서비스를 만드는 회사로, 이용자의 개인정보를 소중하게 생각하며 관련 법령을 준수합니다. 이 방침은 회사의 웹사이트, 모바일 게임·앱, HTML5 웹 게임에 적용됩니다.</p>
       <div class="page-meta">
-        <span data-i18n="pp.effective">시행일: 2026년 12월 31일</span>
-        <span data-i18n="pp.version">버전 1.0</span>
+        <span data-i18n="pp.effective">시행일: 2027년 1월 1일</span>
+        <span data-i18n="pp.version">버전 1.1</span>
+        <span data-i18n="pp.history">변경 이력: v1.0(2026-12-31) → v1.1(2027-01-01) — 실시간 랭킹·광고·인앱 결제 반영</span>
       </div>
     </div>
   </section>
@@ -89,11 +103,11 @@
           <li><a href="#pp1" data-i18n="pp.toc1">1. 총칙 및 적용 범위</a></li>
           <li><a href="#pp2" data-i18n="pp.toc2">2. 수집하는 개인정보 항목 및 수집 방법</a></li>
           <li><a href="#pp3" data-i18n="pp.toc3">3. 개인정보의 수집·이용 목적</a></li>
-          <li><a href="#pp4" data-i18n="pp.toc4">4. 개인정보의 보유 및 이용 기간</a></li>
+          <li><a href="#pp4" data-i18n="pp.toc4">4. 개인정보의 보유, 이용 기간 및 삭제 절차</a></li>
           <li><a href="#pp5" data-i18n="pp.toc5">5. 모바일 게임·앱, 권한 및 광고</a></li>
           <li><a href="#pp6" data-i18n="pp.toc6">6. 쿠키 및 로컬 저장소</a></li>
           <li><a href="#pp7" data-i18n="pp.toc7">7. 개인정보의 제3자 제공</a></li>
-          <li><a href="#pp8" data-i18n="pp.toc8">8. 개인정보의 국외 이전</a></li>
+          <li><a href="#pp8" data-i18n="pp.toc8">8. 개인정보의 국외 이전 및 처리 위탁</a></li>
           <li><a href="#pp9" data-i18n="pp.toc9">9. 아동의 개인정보 보호</a></li>
           <li><a href="#pp10" data-i18n="pp.toc10">10. 이용자의 권리 및 행사 방법</a></li>
           <li><a href="#pp11" data-i18n="pp.toc11">11. 개인정보의 안전성 확보 조치</a></li>
@@ -107,19 +121,30 @@
         <section id="pp1">
           <h2><span class="n">01</span><span data-i18n="pp1.h">총칙 및 적용 범위</span></h2>
           <p data-i18n="pp1.p1">주식회사 이노숲(영문: Inosup Co., Ltd., 이하 '회사')은 이용자의 개인정보를 소중하게 생각하며, 「개인정보 보호법」 등 관련 법령을 준수합니다. 본 개인정보처리방침(이하 '방침')은 회사가 개발·제공하는 모바일 게임과 앱, HTML5 웹 게임, 공식 웹사이트 등 모든 서비스(이하 '서비스')에 적용됩니다.</p>
-          <p data-i18n="pp1.p2">현재 서비스에는 공식 홈페이지, 2D 도트 웹 게임 '심연의 도트 던전(Abyss Pixel Dungeon)'과 향후 출시 예정인 모바일 버전, 상권 방문 인증·지역 쿠폰 플랫폼 '비지온(Visiton)' 및 관련 애플리케이션이 포함됩니다.</p>
+          <p data-i18n="pp1.p2">현재 서비스에는 공식 홈페이지, 2D 도트 액션 로그라이크 게임 '심연의 도트 던전(Abyss Pixel Dungeon)'의 웹 버전과 Google Play Android 앱 버전, 상권 방문 인증·지역 쿠폰 플랫폼 '비지온(Visiton)' 및 관련 애플리케이션이 포함됩니다.</p>
           <p data-i18n="pp1.p3">이 방침은 웹사이트에 항상 공개되며, 이용자는 언제든지 확인할 수 있습니다. 동의가 필요한 개인정보 처리에 대해서는 별도의 동의 절차를 거칩니다.</p>
+          <p data-i18n="pp1.p4">본 방침은 2027년 1월 1일자로 v1.1로 개정되었습니다. v1.0(2026년 12월 31일 시행)을 기준으로 '심연의 도트 던전'의 실시간 랭킹(Supabase Inc.), Android 앱 버전의 광고(Google LLC · AdMob)와 인앱 결제(Google LLC · Google Play 결제), 랭킹 기록의 보유 및 삭제 요청 절차를 반영했습니다.</p>
         </section>
 
         <section id="pp2">
           <h2><span class="n">02</span><span data-i18n="pp2.h">수집하는 개인정보 항목 및 수집 방법</span></h2>
           <p data-i18n="pp2.p1">회사는 서비스 제공에 필요한 최소한의 정보만 수집합니다.</p>
+          <h3 data-i18n="pp2.h_collect">수집·처리하는 항목</h3>
           <ul class="info-list">
             <li><strong data-i18n="pp2.a1_t">문의 응대</strong><span data-i18n="pp2.a1_d">이메일 주소, 문의 내용, 회신에 필요한 정보 — 이용자가 이메일로 문의할 때 수집</span></li>
-            <li><strong data-i18n="pp2.a2_t">웹 게임 이용</strong><span data-i18n="pp2.a2_d">게임 진행 데이터(세이브·설정) — 이용자의 브라우저 localStorage에만 저장되며 회사 서버로 전송되지 않습니다.</span></li>
-            <li><strong data-i18n="pp2.a3_t">웹사이트 설정</strong><span data-i18n="pp2.a3_d">언어(KR/EN) 및 화면 테마(라이트/다크) 설정 — 브라우저 localStorage에만 저장</span></li>
-            <li><strong data-i18n="pp2.a4_t">자동 수집되는 접속 정보</strong><span data-i18n="pp2.a4_d">IP 주소, 브라우저 정보, 접속 시각 등 — 웹사이트 호스팅 과정에서 서버 기록으로 자동 생성</span></li>
-            <li><strong data-i18n="pp2.a5_t">앱 권한(향후)</strong><span data-i18n="pp2.a5_d">카메라, 위치, 알림 등 — 앱 기능 제공을 위해 필요한 경우에만 동의 후 수집(5항 참고)</span></li>
+            <li><strong data-i18n="pp2.a2_t">웹 게임 이용(로컬 저장)</strong><span data-i18n="pp2.a2_d">게임 진행 데이터(세이브·설정) — 이용자의 브라우저 localStorage에만 저장됩니다. 단, 실시간 랭킹에 참여하면 아래 '실시간 랭킹' 항목의 기록만 랭킹 서버로 전송됩니다.</span></li>
+            <li><strong data-i18n="pp2.a3_t">실시간 랭킹 (Supabase Inc. · 저장 리전: 대한민국 서울)</strong><span data-i18n="pp2.a3_d">익명 기기 식별자(무작위 UUID, pd_lb_uid), 이용자가 직접 입력한 닉네임(2~8자), 게임 기록(난이도, 최고 도달 층, 플레이 시간, 클리어 시간, 전투력 점수, 장착 무기·날개 ID, 앱 버전) — 랭킹 참여 시 랭킹 서버로 전송. 목적: 실시간 순위표 표시 및 내 기록 구분</span></li>
+            <li><strong data-i18n="pp2.a4_t">광고 게재 (Google LLC · AdMob)</strong><span data-i18n="pp2.a4_d">광고 ID(AD_ID), 기기 정보, 광고 노출·클릭 기록 — Android 앱 버전의 보상형·전면 광고 게재 및 부정 클릭 방지 목적으로 수집하며 Google AdMob과 제3자 공유</span></li>
+            <li><strong data-i18n="pp2.a5_t">인앱 결제 (Google LLC · Google Play 결제)</strong><span data-i18n="pp2.a5_d">결제는 Google Play가 직접 처리합니다. 회사는 카드·계좌 정보 등 결제 수단 정보를 수집·보관하지 않으며, 구매 완료 여부(상품 ID·거래 ID)만 기기에 저장합니다.</span></li>
+            <li><strong data-i18n="pp2.a6_t">웹사이트 설정</strong><span data-i18n="pp2.a6_d">언어(KR/EN) 및 화면 테마(라이트/다크) 설정 — 브라우저 localStorage에만 저장</span></li>
+            <li><strong data-i18n="pp2.a7_t">자동 수집되는 접속 정보</strong><span data-i18n="pp2.a7_d">IP 주소, 브라우저 정보, 접속 시각 등 — 웹사이트 호스팅 과정에서 서버 기록으로 자동 생성</span></li>
+            <li><strong data-i18n="pp2.a8_t">앱 권한</strong><span data-i18n="pp2.a8_d">현재 '심연의 도트 던전' Android 앱은 인터넷 연결(INTERNET)과 광고 ID(AD_ID) 외의 권한을 요청하지 않습니다. 카메라·위치·알림 등은 향후 필요한 경우에만 동의 후 사용합니다(5항 참고).</span></li>
+          </ul>
+          <h3 data-i18n="pp2.h_nocollect">수집하지 않는 항목</h3>
+          <ul>
+            <li data-i18n="pp2.n1">회원가입·로그인이 없습니다 — 계정, 비밀번호, 이름, 전화번호 등 회원 정보를 수집하지 않습니다.</li>
+            <li data-i18n="pp2.n2">위치 정보, 연락처를 수집하지 않습니다.</li>
+            <li data-i18n="pp2.n3">사진·동영상, 오디오(마이크), 파일, 캘린더, 메시지, 웹 검색 기록을 수집하지 않습니다.</li>
           </ul>
           <p data-i18n="pp2.p2">회사는 주민등록번호, 여권번호, 운전면허번호, 계좌번호 등 고유식별정보나 민감정보를 수집하지 않습니다. 다만 법령에 근거하거나 이용자의 별도 동의가 있는 경우에 한합니다.</p>
         </section>
@@ -130,31 +155,38 @@
           <ol>
             <li data-i18n="pp3.i1">문의 접수, 회신 및 협업·프로젝트 논의</li>
             <li data-i18n="pp3.i2">서비스 제공·운영 및 이용 편의 제공(언어·테마 설정 유지, 게임 진행 데이터 보관)</li>
-            <li data-i18n="pp3.i3">서비스 품질 개선, 오류 분석 및 대응</li>
-            <li data-i18n="pp3.i4">관련 법령에 따른 의무 이행 및 분쟁 대응</li>
+            <li data-i18n="pp3.i3">실시간 랭킹(순위표) 표시 및 이용자 본인의 기록 구분</li>
+            <li data-i18n="pp3.i4">Android 앱 버전의 보상형·전면 광고 게재 및 부정 클릭 방지</li>
+            <li data-i18n="pp3.i5">인앱 결제 확인·구매 복원 및 중복 지급 방지</li>
+            <li data-i18n="pp3.i6">서비스 품질 개선, 오류 분석 및 대응</li>
+            <li data-i18n="pp3.i7">관련 법령에 따른 의무 이행 및 분쟁 대응</li>
           </ol>
           <p data-i18n="pp3.p2">회사는 수집 목적과 다른 용도로 개인정보를 이용하지 않으며, 목적이 변경되는 경우 필요한 절차(동의 등)를 거칩니다.</p>
         </section>
 
         <section id="pp4">
-          <h2><span class="n">04</span><span data-i18n="pp4.h">개인정보의 보유 및 이용 기간</span></h2>
+          <h2><span class="n">04</span><span data-i18n="pp4.h">개인정보의 보유, 이용 기간 및 삭제 절차</span></h2>
           <p data-i18n="pp4.p1">회사는 개인정보의 수집·이용 목적이 달성되면 지체 없이 파기합니다. 다만 관련 법령에 따라 보관이 필요한 경우에는 해당 기간 동안 안전하게 보관한 후 파기합니다.</p>
           <p data-i18n="pp4.p2">이메일 문의는 문의 처리가 완료된 후 합리적인 기간 내에 삭제합니다.</p>
-          <p data-i18n="pp4.p3">이용자 브라우저의 localStorage에 저장된 설정·게임 데이터는 이용자가 브라우저 설정에서 언제든지 직접 삭제할 수 있으며, 회사 서버에 별도로 보관되지 않습니다.</p>
+          <p data-i18n="pp4.p3">① 기기 저장 데이터(로컬 세이브·설정) — 이용자 기기의 localStorage에만 저장되며, 앱을 삭제하거나 브라우저 저장 데이터를 지우면 자동으로 삭제됩니다. 회사 서버에는 보관되지 않습니다.</p>
+          <p data-i18n="pp4.p4">② 서버 랭킹 기록 — 이용자가 삭제를 요청할 때까지 보관합니다. 랭킹 기록의 삭제를 원하시면 아래 방법으로 요청해 주시면 지체 없이 삭제합니다.</p>
+          <p class="callout" data-i18n-html="pp4.callout"><strong>랭킹 기록 삭제 요청</strong> — <a href="mailto:inosoop2026@gmail.com?subject=%EB%9E%AD%ED%82%B9%20%EA%B8%B0%EB%A1%9D%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">inosoop2026@gmail.com</a>으로 제목 <strong>“랭킹 기록 삭제 요청”</strong>과 함께 게임에서 사용 중인 닉네임(가능하면 도달 층수·난이도)을 보내주시면 해당 기록을 지체 없이 삭제합니다.</p>
+          <p data-i18n="pp4.p5">③ 광고·결제 정보 — 광고 ID는 기기 설정에서 언제든지 재설정·삭제할 수 있으며, 광고 및 결제 관련 정보의 보유 기간은 Google LLC의 정책에 따릅니다.</p>
         </section>
 
         <section id="pp5">
           <h2><span class="n">05</span><span data-i18n="pp5.h">모바일 게임·앱, 권한 및 광고</span></h2>
-          <p data-i18n="pp5.p1">회사가 Google Play 또는 Apple App Store를 통해 모바일 게임이나 앱을 출시하는 경우 본 방침이 해당 게임·앱에도 적용됩니다. 게임·앱은 기능 제공에 필요한 범위에서 다음 권한을 요청할 수 있으며, 이용자는 동의하지 않아도 해당 기능을 제외한 서비스를 이용할 수 있습니다.</p>
+          <p data-i18n="pp5.p1">회사는 Google Play를 통해 '심연의 도트 던전' Android 앱 버전을 제공하며, 본 방침은 해당 게임·앱에도 적용됩니다. 앱은 회원가입·로그인 없이 이용할 수 있고, 현재 요청하는 권한은 인터넷 연결(INTERNET)과 광고 ID(AD_ID)뿐입니다. 향후 카메라·위치·알림 등 권한이 필요한 기능이 추가되는 경우에는 필요한 범위에서만 요청하며, 이용자는 동의하지 않아도 해당 기능을 제외한 서비스를 이용할 수 있습니다.</p>
           <ul>
-            <li data-i18n="pp5.i1">카메라 — QR 코드 스캔 등 방문 인증</li>
-            <li data-i18n="pp5.i2">위치 정보 — 상권 방문 인증</li>
-            <li data-i18n="pp5.i3">알림 — 이벤트·혜택 알림</li>
+            <li data-i18n="pp5.i1">카메라 — QR 코드 스캔 등 방문 인증(향후 추가 시)</li>
+            <li data-i18n="pp5.i2">위치 정보 — 상권 방문 인증(향후 추가 시)</li>
+            <li data-i18n="pp5.i3">알림 — 이벤트·혜택 알림(향후 추가 시)</li>
             <li data-i18n="pp5.i4">기기 내 저장공간 — 게임 데이터·설정 저장</li>
           </ul>
-          <p data-i18n="pp5.p2">게임·앱에 광고(예: Google AdMob)를 도입하는 경우, 회사는 광고 제공을 위해 광고 식별자(Advertising ID), 기기 정보, 광고 노출·클릭 기록 등이 Google 등 광고 파트너에게 전송될 수 있음을 사전에 고지합니다. 이용자는 기기 설정에서 맞춤형 광고를 거부하거나 광고 ID를 재설정할 수 있습니다.</p>
-          <p data-i18n="pp5.p3">인앱 결제가 포함되는 경우 결제는 Google Play 또는 Apple App Store를 통해 처리되며, 회사는 신용카드 번호 등 결제 수단 정보를 직접 수집하거나 보관하지 않습니다.</p>
-          <p data-i18n="pp5.p4">현재 공식 웹사이트와 웹 게임에는 제3자 광고나 이용자 행태 추적 도구를 사용하지 않습니다.</p>
+          <p data-i18n="pp5.p2">Android 앱 버전에는 Google LLC의 Google AdMob이 제공하는 보상형 광고(이용자가 직접 선택해 시청하는 부활 광고 등)와 전면 광고(일정 층 클리어 시 표시)가 포함됩니다. 광고 게재를 위해 광고 ID(AD_ID), 기기 정보, 광고 노출·클릭 기록이 Google LLC(AdMob)에 전송·공유되며, 이는 광고 게재와 부정 클릭 방지를 위해서만 이용됩니다. 이용자는 기기 설정에서 맞춤형 광고를 거부하거나 광고 ID를 재설정·삭제할 수 있습니다.</p>
+          <p data-i18n="pp5.p3">Android 앱 버전에는 인앱 결제(광고 제거, 하트 충전 등)가 포함됩니다. 결제는 Google Play 결제가 직접 처리하며, 회사는 카드 번호·계좌 정보 등 결제 수단 정보를 직접 수집하거나 보관하지 않습니다. 앱은 구매 완료 여부(상품 ID·거래 ID)를 기기에만 저장하여 구매 복원과 중복 지급 방지에 이용합니다.</p>
+          <p data-i18n="pp5.p4">'심연의 도트 던전'의 웹 버전과 Android 앱 버전은 실시간 랭킹을 제공합니다. 랭킹에 참여하면 닉네임(2~8자, 이용자가 직접 입력), 익명 기기 식별자(무작위 UUID, pd_lb_uid), 게임 기록(난이도, 최고 도달 층, 플레이 시간, 클리어 시간, 전투력 점수, 장착 무기·날개 ID, 앱 버전)이 Supabase Inc.의 랭킹 서버(데이터 저장 리전: 대한민국 서울)로 HTTPS를 통해 전송·저장되어 실시간 순위표 표시와 내 기록 구분에 이용됩니다. 이 식별자는 기기에서 무작위로 생성되는 값으로 실명·전화번호 등과 연결되지 않으며, 닉네임과 순위표 내용은 다른 이용자에게 공개됩니다.</p>
+          <p data-i18n="pp5.p5">공식 웹사이트와 웹 게임(브라우저에서 실행되는 버전)에는 제3자 광고나 이용자 행태 추적 도구를 사용하지 않습니다. 다만 Android 앱 버전에는 위와 같이 Google AdMob 광고가 포함되며, 웹 버전과 앱 버전 모두 랭킹에 참여하면 위 랭킹 기록이 Supabase로 전송됩니다.</p>
         </section>
 
         <section id="pp6">
@@ -164,31 +196,64 @@
             <li data-i18n="pp6.i1">언어 설정(KR/EN)</li>
             <li data-i18n="pp6.i2">화면 테마(라이트/다크)</li>
             <li data-i18n="pp6.i3">웹 게임 진행 데이터(세이브·설정)</li>
+            <li data-i18n="pp6.i4">게임 익명 기기 식별자(pd_lb_uid) — 랭킹에서 내 기록을 구분하기 위해 기기에서 무작위로 생성되는 값</li>
           </ul>
-          <p data-i18n="pp6.p2">localStorage는 이용자의 기기에만 저장되며 회사 서버로 전송되지 않습니다. 이용자는 브라우저 설정 또는 저장 데이터 삭제를 통해 언제든지 지울 수 있고, 삭제 시 게임 진행 상황도 함께 사라집니다.</p>
+          <p data-i18n="pp6.p2">localStorage는 이용자의 기기에만 저장되며 회사 서버로 전송되지 않습니다. 다만 랭킹에 참여하면 위 랭킹 기록만 랭킹 서버(Supabase)로 전송됩니다. 이용자는 브라우저 설정 또는 앱 삭제를 통해 언제든지 저장 데이터를 지울 수 있고, 삭제 시 게임 진행 상황도 함께 사라집니다.</p>
         </section>
 
         <section id="pp7">
           <h2><span class="n">07</span><span data-i18n="pp7.h">개인정보의 제3자 제공</span></h2>
-          <p data-i18n="pp7.p1">회사는 이용자의 개인정보를 제3자에게 판매하거나 제공하지 않습니다. 다만 다음의 경우에는 예외로 합니다.</p>
+          <p data-i18n="pp7.p1">회사는 이용자의 개인정보를 판매하지 않으며, 다음의 경우를 제외하고 제3자에게 제공하지 않습니다.</p>
           <ul>
             <li data-i18n="pp7.i1">이용자가 사전에 동의한 경우</li>
             <li data-i18n="pp7.i2">법령의 규정에 따라 요구되는 경우</li>
-            <li data-i18n="pp7.i3">서비스 제공을 위한 인터넷 인프라 사업자의 처리 위탁(아래 8항 참고)</li>
+            <li data-i18n="pp7.i3">광고 게재(제3자 공유) — Android 앱 버전의 광고 ID, 기기 정보, 광고 노출·클릭 기록이 광고 사업자 Google LLC(AdMob)에 전송됩니다.</li>
+            <li data-i18n="pp7.i4">서비스 제공을 위한 처리 위탁(아래 8항 참고) — Google LLC(광고·결제), Supabase Inc.(랭킹 서버)</li>
           </ul>
-          <p data-i18n="pp7.p2">회사는 서비스 운영을 위해 일반적인 인터넷 인프라 서비스(웹사이트 호스팅, 이메일 등)를 이용하며, 해당 사업자는 회사의 지시 범위 내에서만 정보를 처리합니다.</p>
+          <p data-i18n="pp7.p2">회사는 서비스 운영을 위해 일반적인 인터넷 인프라 서비스(웹사이트 호스팅, 이메일 등)를 이용하며, 해당 사업자는 회사의 지시 범위 내에서만 정보를 처리합니다. 처리 위탁과 국외 이전의 대상·항목·목적은 8항의 표와 같습니다.</p>
         </section>
 
         <section id="pp8">
-          <h2><span class="n">08</span><span data-i18n="pp8.h">개인정보의 국외 이전</span></h2>
-          <p data-i18n="pp8.p1">회사는 웹사이트 호스팅, 이메일 등에 해외 기반 인터넷 인프라 서비스(GitHub, Google 등)를 이용할 수 있으며, 이 경우 아래와 같이 최소한의 정보가 국외로 이전될 수 있습니다.</p>
-          <ul class="info-list">
-            <li><strong data-i18n="pp8.b1_t">이전 국가</strong><span data-i18n="pp8.b1_d">미국 등 해당 서비스의 서버가 위치한 국가</span></li>
-            <li><strong data-i18n="pp8.b2_t">이전받는 자</strong><span data-i18n="pp8.b2_d">GitHub, Inc., Google LLC 등 인터넷 인프라 서비스 제공자</span></li>
-            <li><strong data-i18n="pp8.b3_t">이전 항목</strong><span data-i18n="pp8.b3_d">접속 기록, 문의 이메일 등 서비스 이용 과정에서 생성된 정보</span></li>
-            <li><strong data-i18n="pp8.b4_t">이전 시기·방법</strong><span data-i18n="pp8.b4_d">서비스 이용 시 네트워크를 통해 전송되며, 보유 기간은 각 사업자의 정책에 따릅니다.</span></li>
-          </ul>
-          <p data-i18n="pp8.p2">회사는 국외 이전이 발생하는 경우 관련 법령에 따라 필요한 보호 조치를 이행합니다.</p>
+          <h2><span class="n">08</span><span data-i18n="pp8.h">개인정보의 국외 이전 및 처리 위탁</span></h2>
+          <p data-i18n="pp8.p1">회사는 웹사이트 호스팅, 실시간 랭킹, 광고·결제를 위해 아래와 같이 국외 사업자에게 개인정보 처리를 위탁하거나 국외로 이전합니다.</p>
+          <div class="legal-table-wrap">
+            <table class="legal-table" data-i18n-attr="aria-label:pp8.tbl_aria">
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="pp8.th1">받는 곳</th>
+                  <th scope="col" data-i18n="pp8.th2">국가·저장 위치</th>
+                  <th scope="col" data-i18n="pp8.th3">이전·위탁 항목</th>
+                  <th scope="col" data-i18n="pp8.th4">목적</th>
+                  <th scope="col" data-i18n="pp8.th5">보유 기간</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-i18n="pp8.r1c1">Google LLC (AdMob · Google Play 결제)</td>
+                  <td data-i18n="pp8.r1c2">미국 등 (Google 정책에 따른 국가)</td>
+                  <td data-i18n="pp8.r1c3">광고 ID(AD_ID), 기기 정보, 광고 노출·클릭 기록, 인앱 결제 처리 정보</td>
+                  <td data-i18n="pp8.r1c4">광고 게재, 결제 처리</td>
+                  <td data-i18n="pp8.r1c5">Google 정책에 따름</td>
+                </tr>
+                <tr>
+                  <td data-i18n="pp8.r2c1">Supabase Inc. (랭킹 서버)</td>
+                  <td data-i18n="pp8.r2c2">데이터 저장 리전: 대한민국 서울 (미국 법인)</td>
+                  <td data-i18n="pp8.r2c3">닉네임, 익명 기기 식별자(pd_lb_uid), 게임 기록</td>
+                  <td data-i18n="pp8.r2c4">실시간 랭킹 저장</td>
+                  <td data-i18n="pp8.r2c5">삭제 요청 시까지</td>
+                </tr>
+                <tr>
+                  <td data-i18n="pp8.r3c1">GitHub, Inc.</td>
+                  <td data-i18n="pp8.r3c2">미국 등</td>
+                  <td data-i18n="pp8.r3c3">접속 기록, 문의 이메일 등 서비스 이용 과정에서 생성된 정보</td>
+                  <td data-i18n="pp8.r3c4">웹사이트 호스팅</td>
+                  <td data-i18n="pp8.r3c5">GitHub 정책에 따름</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p data-i18n="pp8.p2">이전 시기·방법: 서비스 이용 시 네트워크(HTTPS)를 통해 전송됩니다. Supabase Inc.는 미국 법인이지만 랭킹 데이터의 저장 리전은 대한민국 서울이며, 회사는 국외 이전이 발생하는 경우 관련 법령에 따라 필요한 보호 조치를 이행합니다.</p>
+          <p data-i18n="pp8.p3">이용자는 국외 이전을 거부할 수 있습니다. 다만 랭킹 참여·광고 게재·인앱 결제 등 해당 기능의 이용에는 국외 이전이 필요할 수 있으며, 거부 시 해당 기능은 이용할 수 없습니다.</p>
         </section>
 
         <section id="pp9">
@@ -200,8 +265,9 @@
         <section id="pp10">
           <h2><span class="n">10</span><span data-i18n="pp10.h">이용자의 권리 및 행사 방법</span></h2>
           <p data-i18n="pp10.p1">이용자는 회사에 대해 언제든지 자신의 개인정보에 대한 열람, 정정, 삭제, 처리 정지 등을 요청할 수 있습니다. 요청은 아래 13항의 이메일로 보내주시면 지체 없이 처리하겠습니다.</p>
-          <p data-i18n="pp10.p2">이용자는 브라우저 설정을 통해 쿠키·로컬 저장소를 삭제하거나 차단할 수 있으며, 앱의 경우 기기 설정에서 앱 권한을 언제든지 변경하거나 철회할 수 있습니다.</p>
+          <p data-i18n="pp10.p2">이용자는 브라우저 설정을 통해 쿠키·로컬 저장소를 삭제하거나 차단할 수 있으며, 앱의 경우 기기 설정에서 앱 권한을 변경·철회하거나 광고 ID를 재설정·삭제할 수 있습니다.</p>
           <p data-i18n="pp10.p3">캘리포니아 등 일부 지역의 이용자는 거주 지역 법령에 따른 추가적인 권리를 가질 수 있으며, 회사는 이러한 요청을 차별 없이 처리합니다.</p>
+          <p data-i18n="pp10.p4">앱에서 수집된 정보의 삭제를 원하는 경우 4항의 절차에 따라 이메일(inosoop2026@gmail.com, 제목 '랭킹 기록 삭제 요청')로 요청할 수 있습니다. 앱을 삭제하면 기기 저장 데이터(로컬 세이브)는 함께 삭제됩니다.</p>
         </section>
 
         <section id="pp11">
@@ -214,6 +280,7 @@
           <h2><span class="n">12</span><span data-i18n="pp12.h">방침의 변경</span></h2>
           <p data-i18n="pp12.p1">이 방침은 관련 법령의 개정, 서비스 내용의 변경 등에 따라 개정될 수 있습니다. 방침을 변경하는 경우 웹사이트에 시행일과 주요 변경 내용을 게시합니다.</p>
           <p data-i18n="pp12.p2">중요한 변경사항이 있는 경우 시행일로부터 합리적인 기간 전에 공지하며, 이용자는 웹사이트에서 항상 최신 방침을 확인할 수 있습니다.</p>
+          <p data-i18n="pp12.p3">주요 변경 이력: v1.0(2026년 12월 31일 시행) → v1.1(2027년 1월 1일 시행) — 실시간 랭킹(Supabase), 광고(Google AdMob), 인앱 결제(Google Play) 항목 추가 및 랭킹 기록 삭제 요청 절차 명시.</p>
         </section>
 
         <section id="pp13">
@@ -226,7 +293,7 @@
             <li><strong data-i18n="pp13.l4">주소</strong><span data-i18n="biz.address_val">경기도 양주시 화합로 1710번길 12, 4층 425호 (11465)</span></li>
           </ul>
           <p data-i18n="pp13.p2">개인정보 침해에 대한 신고나 상담이 필요한 경우 한국인터넷진흥원 개인정보침해신고센터(국번 없이 118, privacy.kisa.or.kr)에 문의하실 수 있습니다.</p>
-          <p class="doc-footer" data-i18n="pp.doc_footer">본 방침은 2026년 12월 31일부터 시행됩니다.</p>
+          <p class="doc-footer" data-i18n="pp13.doc_footer">본 방침은 2027년 1월 1일부터 시행됩니다.</p>
         </section>
 
       </article>
@@ -291,6 +358,201 @@
 </footer>
 
 <script src="assets/i18n.js"></script>
+<script>
+/* privacy.html v1.1 — 이 페이지 전용 한/영 문구(v1.1). assets/i18n.js(공용)는 수정하지 않는다. */
+(function () {
+  var I = window.INOSUP_I18N;
+  if (!I) return;
+  var KO = {
+  "pp.effective": "시행일: 2027년 1월 1일",
+  "pp.version": "버전 1.1",
+  "pp.history": "변경 이력: v1.0(2026-12-31) → v1.1(2027-01-01) — 실시간 랭킹·광고·인앱 결제 반영",
+  "pp.toc4": "4. 개인정보의 보유, 이용 기간 및 삭제 절차",
+  "pp.toc8": "8. 개인정보의 국외 이전 및 처리 위탁",
+  "pp1.p2": "현재 서비스에는 공식 홈페이지, 2D 도트 액션 로그라이크 게임 '심연의 도트 던전(Abyss Pixel Dungeon)'의 웹 버전과 Google Play Android 앱 버전, 상권 방문 인증·지역 쿠폰 플랫폼 '비지온(Visiton)' 및 관련 애플리케이션이 포함됩니다.",
+  "pp1.p4": "본 방침은 2027년 1월 1일자로 v1.1로 개정되었습니다. v1.0(2026년 12월 31일 시행)을 기준으로 '심연의 도트 던전'의 실시간 랭킹(Supabase Inc.), Android 앱 버전의 광고(Google LLC · AdMob)와 인앱 결제(Google LLC · Google Play 결제), 랭킹 기록의 보유 및 삭제 요청 절차를 반영했습니다.",
+  "pp2.h_collect": "수집·처리하는 항목",
+  "pp2.a1_t": "문의 응대",
+  "pp2.a1_d": "이메일 주소, 문의 내용, 회신에 필요한 정보 — 이용자가 이메일로 문의할 때 수집",
+  "pp2.a2_t": "웹 게임 이용(로컬 저장)",
+  "pp2.a2_d": "게임 진행 데이터(세이브·설정) — 이용자의 브라우저 localStorage에만 저장됩니다. 단, 실시간 랭킹에 참여하면 아래 '실시간 랭킹' 항목의 기록만 랭킹 서버로 전송됩니다.",
+  "pp2.a3_t": "실시간 랭킹 (Supabase Inc. · 저장 리전: 대한민국 서울)",
+  "pp2.a3_d": "익명 기기 식별자(무작위 UUID, pd_lb_uid), 이용자가 직접 입력한 닉네임(2~8자), 게임 기록(난이도, 최고 도달 층, 플레이 시간, 클리어 시간, 전투력 점수, 장착 무기·날개 ID, 앱 버전) — 랭킹 참여 시 랭킹 서버로 전송. 목적: 실시간 순위표 표시 및 내 기록 구분",
+  "pp2.a4_t": "광고 게재 (Google LLC · AdMob)",
+  "pp2.a4_d": "광고 ID(AD_ID), 기기 정보, 광고 노출·클릭 기록 — Android 앱 버전의 보상형·전면 광고 게재 및 부정 클릭 방지 목적으로 수집하며 Google AdMob과 제3자 공유",
+  "pp2.a5_t": "인앱 결제 (Google LLC · Google Play 결제)",
+  "pp2.a5_d": "결제는 Google Play가 직접 처리합니다. 회사는 카드·계좌 정보 등 결제 수단 정보를 수집·보관하지 않으며, 구매 완료 여부(상품 ID·거래 ID)만 기기에 저장합니다.",
+  "pp2.a6_t": "웹사이트 설정",
+  "pp2.a6_d": "언어(KR/EN) 및 화면 테마(라이트/다크) 설정 — 브라우저 localStorage에만 저장",
+  "pp2.a7_t": "자동 수집되는 접속 정보",
+  "pp2.a7_d": "IP 주소, 브라우저 정보, 접속 시각 등 — 웹사이트 호스팅 과정에서 서버 기록으로 자동 생성",
+  "pp2.a8_t": "앱 권한",
+  "pp2.a8_d": "현재 '심연의 도트 던전' Android 앱은 인터넷 연결(INTERNET)과 광고 ID(AD_ID) 외의 권한을 요청하지 않습니다. 카메라·위치·알림 등은 향후 필요한 경우에만 동의 후 사용합니다(5항 참고).",
+  "pp2.h_nocollect": "수집하지 않는 항목",
+  "pp2.n1": "회원가입·로그인이 없습니다 — 계정, 비밀번호, 이름, 전화번호 등 회원 정보를 수집하지 않습니다.",
+  "pp2.n2": "위치 정보, 연락처를 수집하지 않습니다.",
+  "pp2.n3": "사진·동영상, 오디오(마이크), 파일, 캘린더, 메시지, 웹 검색 기록을 수집하지 않습니다.",
+  "pp2.p2": "회사는 주민등록번호, 여권번호, 운전면허번호, 계좌번호 등 고유식별정보나 민감정보를 수집하지 않습니다. 다만 법령에 근거하거나 이용자의 별도 동의가 있는 경우에 한합니다.",
+  "pp3.i1": "문의 접수, 회신 및 협업·프로젝트 논의",
+  "pp3.i2": "서비스 제공·운영 및 이용 편의 제공(언어·테마 설정 유지, 게임 진행 데이터 보관)",
+  "pp3.i3": "실시간 랭킹(순위표) 표시 및 이용자 본인의 기록 구분",
+  "pp3.i4": "Android 앱 버전의 보상형·전면 광고 게재 및 부정 클릭 방지",
+  "pp3.i5": "인앱 결제 확인·구매 복원 및 중복 지급 방지",
+  "pp3.i6": "서비스 품질 개선, 오류 분석 및 대응",
+  "pp3.i7": "관련 법령에 따른 의무 이행 및 분쟁 대응",
+  "pp4.h": "개인정보의 보유, 이용 기간 및 삭제 절차",
+  "pp4.p1": "회사는 개인정보의 수집·이용 목적이 달성되면 지체 없이 파기합니다. 다만 관련 법령에 따라 보관이 필요한 경우에는 해당 기간 동안 안전하게 보관한 후 파기합니다.",
+  "pp4.p2": "이메일 문의는 문의 처리가 완료된 후 합리적인 기간 내에 삭제합니다.",
+  "pp4.p3": "① 기기 저장 데이터(로컬 세이브·설정) — 이용자 기기의 localStorage에만 저장되며, 앱을 삭제하거나 브라우저 저장 데이터를 지우면 자동으로 삭제됩니다. 회사 서버에는 보관되지 않습니다.",
+  "pp4.p4": "② 서버 랭킹 기록 — 이용자가 삭제를 요청할 때까지 보관합니다. 랭킹 기록의 삭제를 원하시면 아래 방법으로 요청해 주시면 지체 없이 삭제합니다.",
+  "pp4.callout": "<strong>랭킹 기록 삭제 요청</strong> — <a href=\"mailto:inosoop2026@gmail.com?subject=%EB%9E%AD%ED%82%B9%20%EA%B8%B0%EB%A1%9D%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD\">inosoop2026@gmail.com</a>으로 제목 <strong>“랭킹 기록 삭제 요청”</strong>과 함께 게임에서 사용 중인 닉네임(가능하면 도달 층수·난이도)을 보내주시면 해당 기록을 지체 없이 삭제합니다.",
+  "pp4.p5": "③ 광고·결제 정보 — 광고 ID는 기기 설정에서 언제든지 재설정·삭제할 수 있으며, 광고 및 결제 관련 정보의 보유 기간은 Google LLC의 정책에 따릅니다.",
+  "pp5.p1": "회사는 Google Play를 통해 '심연의 도트 던전' Android 앱 버전을 제공하며, 본 방침은 해당 게임·앱에도 적용됩니다. 앱은 회원가입·로그인 없이 이용할 수 있고, 현재 요청하는 권한은 인터넷 연결(INTERNET)과 광고 ID(AD_ID)뿐입니다. 향후 카메라·위치·알림 등 권한이 필요한 기능이 추가되는 경우에는 필요한 범위에서만 요청하며, 이용자는 동의하지 않아도 해당 기능을 제외한 서비스를 이용할 수 있습니다.",
+  "pp5.i1": "카메라 — QR 코드 스캔 등 방문 인증(향후 추가 시)",
+  "pp5.i2": "위치 정보 — 상권 방문 인증(향후 추가 시)",
+  "pp5.i3": "알림 — 이벤트·혜택 알림(향후 추가 시)",
+  "pp5.i4": "기기 내 저장공간 — 게임 데이터·설정 저장",
+  "pp5.p2": "Android 앱 버전에는 Google LLC의 Google AdMob이 제공하는 보상형 광고(이용자가 직접 선택해 시청하는 부활 광고 등)와 전면 광고(일정 층 클리어 시 표시)가 포함됩니다. 광고 게재를 위해 광고 ID(AD_ID), 기기 정보, 광고 노출·클릭 기록이 Google LLC(AdMob)에 전송·공유되며, 이는 광고 게재와 부정 클릭 방지를 위해서만 이용됩니다. 이용자는 기기 설정에서 맞춤형 광고를 거부하거나 광고 ID를 재설정·삭제할 수 있습니다.",
+  "pp5.p3": "Android 앱 버전에는 인앱 결제(광고 제거, 하트 충전 등)가 포함됩니다. 결제는 Google Play 결제가 직접 처리하며, 회사는 카드 번호·계좌 정보 등 결제 수단 정보를 직접 수집하거나 보관하지 않습니다. 앱은 구매 완료 여부(상품 ID·거래 ID)를 기기에만 저장하여 구매 복원과 중복 지급 방지에 이용합니다.",
+  "pp5.p4": "'심연의 도트 던전'의 웹 버전과 Android 앱 버전은 실시간 랭킹을 제공합니다. 랭킹에 참여하면 닉네임(2~8자, 이용자가 직접 입력), 익명 기기 식별자(무작위 UUID, pd_lb_uid), 게임 기록(난이도, 최고 도달 층, 플레이 시간, 클리어 시간, 전투력 점수, 장착 무기·날개 ID, 앱 버전)이 Supabase Inc.의 랭킹 서버(데이터 저장 리전: 대한민국 서울)로 HTTPS를 통해 전송·저장되어 실시간 순위표 표시와 내 기록 구분에 이용됩니다. 이 식별자는 기기에서 무작위로 생성되는 값으로 실명·전화번호 등과 연결되지 않으며, 닉네임과 순위표 내용은 다른 이용자에게 공개됩니다.",
+  "pp5.p5": "공식 웹사이트와 웹 게임(브라우저에서 실행되는 버전)에는 제3자 광고나 이용자 행태 추적 도구를 사용하지 않습니다. 다만 Android 앱 버전에는 위와 같이 Google AdMob 광고가 포함되며, 웹 버전과 앱 버전 모두 랭킹에 참여하면 위 랭킹 기록이 Supabase로 전송됩니다.",
+  "pp6.i4": "게임 익명 기기 식별자(pd_lb_uid) — 랭킹에서 내 기록을 구분하기 위해 기기에서 무작위로 생성되는 값",
+  "pp6.p2": "localStorage는 이용자의 기기에만 저장되며 회사 서버로 전송되지 않습니다. 다만 랭킹에 참여하면 위 랭킹 기록만 랭킹 서버(Supabase)로 전송됩니다. 이용자는 브라우저 설정 또는 앱 삭제를 통해 언제든지 저장 데이터를 지울 수 있고, 삭제 시 게임 진행 상황도 함께 사라집니다.",
+  "pp7.p1": "회사는 이용자의 개인정보를 판매하지 않으며, 다음의 경우를 제외하고 제3자에게 제공하지 않습니다.",
+  "pp7.i1": "이용자가 사전에 동의한 경우",
+  "pp7.i2": "법령의 규정에 따라 요구되는 경우",
+  "pp7.i3": "광고 게재(제3자 공유) — Android 앱 버전의 광고 ID, 기기 정보, 광고 노출·클릭 기록이 광고 사업자 Google LLC(AdMob)에 전송됩니다.",
+  "pp7.i4": "서비스 제공을 위한 처리 위탁(아래 8항 참고) — Google LLC(광고·결제), Supabase Inc.(랭킹 서버)",
+  "pp7.p2": "회사는 서비스 운영을 위해 일반적인 인터넷 인프라 서비스(웹사이트 호스팅, 이메일 등)를 이용하며, 해당 사업자는 회사의 지시 범위 내에서만 정보를 처리합니다. 처리 위탁과 국외 이전의 대상·항목·목적은 8항의 표와 같습니다.",
+  "pp8.h": "개인정보의 국외 이전 및 처리 위탁",
+  "pp8.p1": "회사는 웹사이트 호스팅, 실시간 랭킹, 광고·결제를 위해 아래와 같이 국외 사업자에게 개인정보 처리를 위탁하거나 국외로 이전합니다.",
+  "pp8.tbl_aria": "개인정보 국외 이전 및 처리 위탁 표",
+  "pp8.th1": "받는 곳",
+  "pp8.th2": "국가·저장 위치",
+  "pp8.th3": "이전·위탁 항목",
+  "pp8.th4": "목적",
+  "pp8.th5": "보유 기간",
+  "pp8.r1c1": "Google LLC (AdMob · Google Play 결제)",
+  "pp8.r1c2": "미국 등 (Google 정책에 따른 국가)",
+  "pp8.r1c3": "광고 ID(AD_ID), 기기 정보, 광고 노출·클릭 기록, 인앱 결제 처리 정보",
+  "pp8.r1c4": "광고 게재, 결제 처리",
+  "pp8.r1c5": "Google 정책에 따름",
+  "pp8.r2c1": "Supabase Inc. (랭킹 서버)",
+  "pp8.r2c2": "데이터 저장 리전: 대한민국 서울 (미국 법인)",
+  "pp8.r2c3": "닉네임, 익명 기기 식별자(pd_lb_uid), 게임 기록",
+  "pp8.r2c4": "실시간 랭킹 저장",
+  "pp8.r2c5": "삭제 요청 시까지",
+  "pp8.r3c1": "GitHub, Inc.",
+  "pp8.r3c2": "미국 등",
+  "pp8.r3c3": "접속 기록, 문의 이메일 등 서비스 이용 과정에서 생성된 정보",
+  "pp8.r3c4": "웹사이트 호스팅",
+  "pp8.r3c5": "GitHub 정책에 따름",
+  "pp8.p2": "이전 시기·방법: 서비스 이용 시 네트워크(HTTPS)를 통해 전송됩니다. Supabase Inc.는 미국 법인이지만 랭킹 데이터의 저장 리전은 대한민국 서울이며, 회사는 국외 이전이 발생하는 경우 관련 법령에 따라 필요한 보호 조치를 이행합니다.",
+  "pp8.p3": "이용자는 국외 이전을 거부할 수 있습니다. 다만 랭킹 참여·광고 게재·인앱 결제 등 해당 기능의 이용에는 국외 이전이 필요할 수 있으며, 거부 시 해당 기능은 이용할 수 없습니다.",
+  "pp10.p2": "이용자는 브라우저 설정을 통해 쿠키·로컬 저장소를 삭제하거나 차단할 수 있으며, 앱의 경우 기기 설정에서 앱 권한을 변경·철회하거나 광고 ID를 재설정·삭제할 수 있습니다.",
+  "pp10.p4": "앱에서 수집된 정보의 삭제를 원하는 경우 4항의 절차에 따라 이메일(inosoop2026@gmail.com, 제목 '랭킹 기록 삭제 요청')로 요청할 수 있습니다. 앱을 삭제하면 기기 저장 데이터(로컬 세이브)는 함께 삭제됩니다.",
+  "pp12.p3": "주요 변경 이력: v1.0(2026년 12월 31일 시행) → v1.1(2027년 1월 1일 시행) — 실시간 랭킹(Supabase), 광고(Google AdMob), 인앱 결제(Google Play) 항목 추가 및 랭킹 기록 삭제 요청 절차 명시.",
+  "pp13.doc_footer": "본 방침은 2027년 1월 1일부터 시행됩니다."
+};
+  var EN = {
+  "pp.effective": "Effective date: January 1, 2027",
+  "pp.version": "Version 1.1",
+  "pp.history": "Revision history: v1.0 (Dec 31, 2026) → v1.1 (Jan 1, 2027) — real-time leaderboard, ads, and in-app purchases added",
+  "pp.toc4": "4. Retention, Use Period, and Deletion Requests",
+  "pp.toc8": "8. International Transfers and Processing Entrustment",
+  "pp1.p2": "The Services currently include the official website; the 2D pixel action roguelike 'Abyss Pixel Dungeon' (web version and Google Play Android app); and the local commercial district visit-verification and coupon platform 'VisitOn (비지온)' and related applications.",
+  "pp1.p4": "This Policy was revised to v1.1 as of January 1, 2027. Building on v1.0 (effective December 31, 2026), it reflects the real-time leaderboard (Supabase Inc.) of 'Abyss Pixel Dungeon', advertising (Google LLC · AdMob) and in-app purchases (Google LLC · Google Play Billing) in the Android app version, and the procedure for retaining and deleting leaderboard records.",
+  "pp2.h_collect": "Information We Collect and Process",
+  "pp2.a1_t": "Inquiries",
+  "pp2.a1_d": "Email address, inquiry content, and information needed to reply — collected when you contact us by email",
+  "pp2.a2_t": "Web Game Play (local storage)",
+  "pp2.a2_d": "Game progress data (saves, settings) — stored only in your browser's localStorage. If you join the real-time leaderboard, however, only the leaderboard record below is sent to the leaderboard server.",
+  "pp2.a3_t": "Real-time Leaderboard (Supabase Inc. · storage region: Seoul, Republic of Korea)",
+  "pp2.a3_d": "Anonymous device identifier (random UUID, pd_lb_uid), nickname you enter yourself (2–8 characters), game record (difficulty, highest floor reached, play time, clear time, power score, equipped weapon/wing IDs, app version) — sent to the leaderboard server when you join the leaderboard. Purpose: displaying the real-time ranking board and identifying your own record",
+  "pp2.a4_t": "Advertising (Google LLC · AdMob)",
+  "pp2.a4_d": "Advertising ID (AD_ID), device information, ad impression and click records — collected for showing rewarded and interstitial ads in the Android app version and for preventing invalid clicks, and shared with Google AdMob as a third party",
+  "pp2.a5_t": "In-app Purchases (Google LLC · Google Play Billing)",
+  "pp2.a5_d": "Payments are processed directly by Google Play. The Company does not collect or store payment details such as card or bank account information; only the purchase status (product ID, transaction ID) is stored on the device.",
+  "pp2.a6_t": "Website Preferences",
+  "pp2.a6_d": "Language (KR/EN) and theme (light/dark) — stored only in your browser's localStorage",
+  "pp2.a7_t": "Automatic Connection Data",
+  "pp2.a7_d": "IP address, browser information, time of access — generated as server logs by our website hosting",
+  "pp2.a8_t": "App Permissions",
+  "pp2.a8_d": "The 'Abyss Pixel Dungeon' Android app currently requests no permissions other than internet access (INTERNET) and Advertising ID (AD_ID). Camera, location, notifications, and similar permissions will be used only with your consent where needed in the future (see Section 5).",
+  "pp2.h_nocollect": "Information We Do Not Collect",
+  "pp2.n1": "No sign-up or login — we do not collect account information such as accounts, passwords, names, or phone numbers.",
+  "pp2.n2": "We do not collect location information or contacts.",
+  "pp2.n3": "We do not collect photos or videos, audio (microphone), files, calendar, messages, or web search history.",
+  "pp2.p2": "We do not collect unique identifiers or sensitive information such as resident registration numbers, passport numbers, driver's license numbers, or bank account numbers, except where required by law or with your separate consent.",
+  "pp3.i1": "Receiving and responding to inquiries, and discussing partnerships and projects",
+  "pp3.i2": "Providing and operating the Services and keeping them convenient (remembering language and theme settings, storing game progress)",
+  "pp3.i3": "Displaying the real-time leaderboard (ranking board) and identifying your own record",
+  "pp3.i4": "Showing rewarded and interstitial ads in the Android app version and preventing invalid clicks",
+  "pp3.i5": "Confirming in-app purchases, restoring purchases, and preventing duplicate grants",
+  "pp3.i6": "Improving service quality and analyzing and responding to errors",
+  "pp3.i7": "Complying with legal obligations and responding to disputes",
+  "pp4.h": "Retention, Use Period, and Deletion Requests",
+  "pp4.p1": "We destroy personal information without delay once the purpose of collection and use has been achieved. Where retention is required by law, we keep the information safely for that period and then destroy it.",
+  "pp4.p2": "Email inquiries are deleted within a reasonable period after the inquiry has been handled.",
+  "pp4.p3": "① Device data (local saves and settings) — stored only in the localStorage of your device and deleted automatically when you uninstall the app or clear browser data. It is not kept on our servers.",
+  "pp4.p4": "② Server leaderboard records — kept until you request deletion. If you want your leaderboard record deleted, send a request as described below and we will delete it without delay.",
+  "pp4.callout": "<strong>Requesting deletion of a leaderboard record</strong> — Email <a href=\"mailto:inosoop2026@gmail.com?subject=%EB%9E%AD%ED%82%B9%20%EA%B8%B0%EB%A1%9D%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD\">inosoop2026@gmail.com</a> with the subject <strong>\"랭킹 기록 삭제 요청\"</strong> and the nickname you use in the game (and, if possible, your approximate floor and difficulty), and we will delete the record without delay.",
+  "pp4.p5": "③ Advertising and payment data — you can reset or delete your Advertising ID at any time in your device settings, and how long advertising and payment information is kept follows Google LLC's policy.",
+  "pp5.p1": "The Company provides the 'Abyss Pixel Dungeon' Android app version through Google Play, and this Policy applies to that game and app as well. The app can be used without sign-up or login, and the only permissions it currently requests are internet access (INTERNET) and Advertising ID (AD_ID). If features requiring permissions such as camera, location, or notifications are added in the future, we will request them only to the extent needed, and you may decline them and still use the Services without those features.",
+  "pp5.i1": "Camera — visit verification such as QR code scanning (when added in the future)",
+  "pp5.i2": "Location — verifying visits to local commercial districts (when added in the future)",
+  "pp5.i3": "Notifications — event and benefit alerts (when added in the future)",
+  "pp5.i4": "On-device storage — saving game data and settings",
+  "pp5.p2": "The Android app version includes rewarded ads (such as a revive ad you choose to watch) and interstitial ads (shown after clearing certain floors) provided by Google AdMob of Google LLC. To serve ads, your Advertising ID (AD_ID), device information, and ad impression and click records are sent to and shared with Google LLC (AdMob), and are used only to serve ads and prevent invalid clicks. You can opt out of personalized ads or reset or delete your Advertising ID in your device settings.",
+  "pp5.p3": "The Android app version includes in-app purchases (ad removal, heart refills, and similar). Payments are processed directly by Google Play Billing, and the Company does not directly collect or store payment details such as card or bank account numbers. The app stores only the purchase status (product ID, transaction ID) on the device, for purchase restoration and preventing duplicate grants.",
+  "pp5.p4": "The web version and the Android app version of 'Abyss Pixel Dungeon' offer a real-time leaderboard. When you join the leaderboard, your nickname (2–8 characters, entered by you), an anonymous device identifier (random UUID, pd_lb_uid), and your game record (difficulty, highest floor reached, play time, clear time, power score, equipped weapon/wing IDs, app version) are sent over HTTPS to and stored on Supabase Inc.'s leaderboard server (data storage region: Seoul, Republic of Korea), and are used to display the real-time ranking board and identify your own record. This identifier is generated randomly on your device and is not linked to your real name, phone number, or similar information; your nickname and leaderboard entry are visible to other players.",
+  "pp5.p5": "Our official website and web games (versions running in a browser) do not use third-party advertising or behavioral tracking tools. The Android app version, however, includes Google AdMob advertising as described above, and in both the web and app versions the leaderboard record above is sent to Supabase when you join the leaderboard.",
+  "pp6.i4": "Game anonymous device identifier (pd_lb_uid) — a value generated randomly on your device to identify your record on the leaderboard",
+  "pp6.p2": "localStorage is stored only on your device and is not sent to our servers. If you join the leaderboard, however, only the leaderboard record above is sent to the leaderboard server (Supabase). You can clear stored data at any time in your browser settings or by uninstalling the app; doing so will also erase your game progress.",
+  "pp7.p1": "We do not sell your personal information, and we do not provide it to third parties except in the following cases:",
+  "pp7.i1": "Where you have given prior consent",
+  "pp7.i2": "Where required by law",
+  "pp7.i3": "Advertising (third-party sharing) — your Advertising ID, device information, and ad impression and click records in the Android app version are sent to the advertising provider Google LLC (AdMob).",
+  "pp7.i4": "Processing entrusted to deliver the Services (see Section 8) — Google LLC (ads, payments), Supabase Inc. (leaderboard server)",
+  "pp7.p2": "We use general internet infrastructure services (website hosting, email, and similar) to operate the Services, and those providers process information only within the scope of our instructions. The recipients, items, and purposes of processing entrustment and international transfers are as shown in the table in Section 8.",
+  "pp8.h": "International Transfers and Processing Entrustment",
+  "pp8.p1": "For website hosting, the real-time leaderboard, and advertising and payments, the Company entrusts personal information processing to, or transfers personal information to, the following overseas providers:",
+  "pp8.tbl_aria": "Table of international transfers and processing entrustment",
+  "pp8.th1": "Recipient",
+  "pp8.th2": "Country / Storage Location",
+  "pp8.th3": "Data Transferred / Entrusted",
+  "pp8.th4": "Purpose",
+  "pp8.th5": "Retention",
+  "pp8.r1c1": "Google LLC (AdMob · Google Play Billing)",
+  "pp8.r1c2": "United States and other countries under Google's policy",
+  "pp8.r1c3": "Advertising ID (AD_ID), device information, ad impression and click records, in-app purchase processing information",
+  "pp8.r1c4": "Serving ads, processing payments",
+  "pp8.r1c5": "Per Google's policy",
+  "pp8.r2c1": "Supabase Inc. (leaderboard server)",
+  "pp8.r2c2": "Data storage region: Seoul, Republic of Korea (US corporation)",
+  "pp8.r2c3": "Nickname, anonymous device identifier (pd_lb_uid), game record",
+  "pp8.r2c4": "Storing real-time leaderboard records",
+  "pp8.r2c5": "Until deletion is requested",
+  "pp8.r3c1": "GitHub, Inc.",
+  "pp8.r3c2": "United States and other countries",
+  "pp8.r3c3": "Access logs, inquiry emails, and other information generated while using the Services",
+  "pp8.r3c4": "Website hosting",
+  "pp8.r3c5": "Per GitHub's policy",
+  "pp8.p2": "When and how: transmitted over the network (HTTPS) when you use the Services. Supabase Inc. is a US corporation, but the storage region for leaderboard data is Seoul, Republic of Korea. Where an international transfer occurs, we take the protective measures required by applicable law.",
+  "pp8.p3": "You may refuse an international transfer. However, the relevant features — such as joining the leaderboard, showing ads, or in-app purchases — may require the transfer, and if you refuse you will not be able to use those features.",
+  "pp10.p2": "You can delete or block cookies and local storage in your browser settings, and for apps you can change or withdraw app permissions or reset or delete your Advertising ID at any time in your device settings.",
+  "pp10.p4": "To have information collected by the app deleted, you may send a request following the procedure in Section 4 (email inosoop2026@gmail.com, subject '랭킹 기록 삭제 요청'). Uninstalling the app also deletes the device data (local saves).",
+  "pp12.p3": "Main revision history: v1.0 (effective December 31, 2026) → v1.1 (effective January 1, 2027) — added the real-time leaderboard (Supabase), advertising (Google AdMob), and in-app purchases (Google Play), and stated the procedure for requesting deletion of leaderboard records.",
+  "pp13.doc_footer": "This Privacy Policy takes effect on January 1, 2027."
+};
+  function put(dict, src) {
+    if (!dict) return;
+    for (var k in src) { if (Object.prototype.hasOwnProperty.call(src, k)) dict[k] = src[k]; }
+  }
+  put(I.ko, KO);
+  put(I.en, EN);
+})();
+</script>
 <script src="assets/main.js"></script>
 </body>
 </html>
